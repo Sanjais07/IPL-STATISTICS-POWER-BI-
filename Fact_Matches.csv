@@ -1,0 +1,1096 @@
+id,season,city,date,match_type,toss_decision,result,result_margin,target_runs,target_overs,super_over,method,umpire1,umpire2,Team1_ID,Team2_ID,Toss_Winner_ID,Winner_ID,Venue_ID,Player_Of_Match_ID
+335982,2007/08,Bangalore,2008-04-18,League,field,runs,140.0,223.0,20.0,N,,Asad Rauf,RE Koertzen,14,7,14,7.0,18,111.0
+335983,2007/08,Chandigarh,2008-04-19,League,bat,runs,33.0,241.0,20.0,N,,MR Benson,SL Shastri,11,1,1,1.0,27,383.0
+335984,2007/08,Delhi,2008-04-19,League,bat,wickets,9.0,130.0,20.0,N,,Aleem Dar,GA Pratapkumar,3,12,12,3.0,12,384.0
+335985,2007/08,Mumbai,2008-04-20,League,bat,wickets,5.0,166.0,20.0,N,,SJ Davis,DJ Harper,9,14,9,14.0,39,411.0
+335986,2007/08,Kolkata,2008-04-20,League,bat,wickets,5.0,111.0,20.0,N,,BF Bowden,K Hariharan,7,2,2,7.0,11,171.0
+335987,2007/08,Jaipur,2008-04-21,League,bat,wickets,6.0,167.0,20.0,N,,Aleem Dar,RB Tiffin,12,11,11,12.0,31,620.0
+335988,2007/08,Hyderabad,2008-04-22,League,bat,wickets,9.0,143.0,20.0,N,,IL Howell,AM Saheba,2,3,2,3.0,28,701.0
+335989,2007/08,Chennai,2008-04-23,League,field,runs,6.0,209.0,20.0,N,,DJ Harper,GA Pratapkumar,1,9,9,1.0,19,398.0
+335990,2007/08,Hyderabad,2008-04-24,League,field,wickets,3.0,215.0,20.0,N,,Asad Rauf,MR Benson,2,12,12,12.0,28,731.0
+335991,2007/08,Chandigarh,2008-04-25,League,field,runs,66.0,183.0,20.0,N,,Aleem Dar,AM Saheba,11,9,9,11.0,27,305.0
+335992,2007/08,Bangalore,2008-04-26,League,field,wickets,7.0,136.0,20.0,N,,MR Benson,IL Howell,14,12,12,12.0,18,620.0
+335993,2007/08,Chennai,2008-04-26,League,bat,wickets,9.0,148.0,20.0,N,,BF Bowden,AV Jayaprakash,1,7,7,1.0,19,265.0
+335994,2007/08,Mumbai,2008-04-27,League,field,wickets,10.0,155.0,20.0,N,,Asad Rauf,SL Shastri,9,2,2,2.0,8,35.0
+335995,2007/08,Chandigarh,2008-04-27,League,bat,wickets,4.0,159.0,20.0,N,,RE Koertzen,I Shivram,11,3,3,11.0,27,608.0
+335996,2007/08,Bangalore,2008-04-28,League,bat,runs,13.0,179.0,20.0,N,,BR Doctrove,RB Tiffin,14,1,1,1.0,18,408.0
+335997,2007/08,Kolkata,2008-04-29,League,bat,wickets,7.0,138.0,20.0,N,,BF Bowden,AV Jayaprakash,7,9,7,9.0,11,630.0
+335998,2007/08,Delhi,2008-04-30,League,field,runs,10.0,192.0,20.0,N,,Aleem Dar,I Shivram,3,14,14,3.0,12,212.0
+335999,2007/08,Hyderabad,2008-05-01,League,field,wickets,7.0,165.0,20.0,N,,BR Doctrove,RB Tiffin,2,11,11,11.0,28,596.0
+336000,2007/08,Jaipur,2008-05-01,League,bat,runs,45.0,197.0,20.0,N,,RE Koertzen,GA Pratapkumar,12,7,12,12.0,31,582.0
+336001,2007/08,Chennai,2008-05-02,League,bat,wickets,8.0,170.0,20.0,N,,BF Bowden,K Hariharan,1,3,1,3.0,19,701.0
+336003,2007/08,Chandigarh,2008-05-03,League,bat,runs,9.0,179.0,20.0,N,,DJ Harper,I Shivram,11,7,11,11.0,27,245.0
+336034,2007/08,Bangalore,2008-05-03,League,field,runs,3.0,157.0,20.0,N,,BR Doctrove,SL Shastri,14,2,2,14.0,18,464.0
+336004,2007/08,Mumbai,2008-05-04,League,field,runs,29.0,163.0,20.0,N,,IL Howell,RE Koertzen,9,3,3,9.0,8,609.0
+336005,2007/08,Jaipur,2008-05-04,League,bat,wickets,8.0,110.0,20.0,N,,Asad Rauf,AV Jayaprakash,12,1,1,12.0,31,655.0
+336006,2007/08,Bangalore,2008-05-05,League,field,wickets,6.0,127.0,20.0,N,,SJ Davis,BR Doctrove,14,11,11,11.0,18,577.0
+336007,2007/08,Chennai,2008-05-06,League,field,wickets,7.0,145.0,20.0,N,,MR Benson,RB Tiffin,1,2,2,2.0,19,35.0
+336008,2007/08,Mumbai,2008-05-07,League,field,wickets,7.0,104.0,20.0,N,,DJ Harper,RE Koertzen,9,12,9,9.0,8,14.0
+336009,2007/08,Delhi,2008-05-08,League,field,wickets,4.0,188.0,20.0,N,,Aleem Dar,RB Tiffin,3,1,1,1.0,12,408.0
+336010,2007/08,Kolkata,2008-05-08,League,bat,runs,5.0,130.0,16.0,N,,Asad Rauf,IL Howell,7,14,7,7.0,11,590.0
+336011,2007/08,Jaipur,2008-05-09,League,field,wickets,8.0,141.0,20.0,N,,MR Benson,AM Saheba,12,2,12,12.0,31,731.0
+336013,2007/08,Chennai,2008-05-10,League,field,runs,18.0,182.0,20.0,N,,AV Jayaprakash,BG Jerling,1,11,11,1.0,19,336.0
+336014,2007/08,Hyderabad,2008-05-11,League,bat,runs,23.0,205.0,20.0,N,,IL Howell,AM Saheba,2,7,7,7.0,28,590.0
+336015,2007/08,Jaipur,2008-05-11,League,field,wickets,3.0,157.0,20.0,N,,SJ Davis,RE Koertzen,12,3,12,12.0,31,620.0
+336016,2007/08,Chandigarh,2008-05-12,League,bat,wickets,9.0,144.0,20.0,N,,BR Doctrove,I Shivram,11,14,14,11.0,27,596.0
+336017,2007/08,Kolkata,2008-05-13,League,bat,runs,23.0,134.0,20.0,N,,Asad Rauf,IL Howell,7,3,7,7.0,11,650.0
+336018,2007/08,Mumbai,2008-05-14,League,field,wickets,9.0,157.0,20.0,N,,BR Doctrove,AM Saheba,9,1,9,9.0,39,630.0
+336020,2007/08,Delhi,2008-05-15,League,field,runs,12.0,195.0,20.0,N,,BG Jerling,GA Pratapkumar,3,2,2,3.0,12,11.0
+336021,2007/08,Mumbai,2008-05-16,League,field,wickets,8.0,68.0,20.0,N,,BR Doctrove,DJ Harper,9,7,9,9.0,39,609.0
+336022,2007/08,Delhi,2008-05-17,League,bat,runs,6.0,89.0,8.0,N,D/L,AV Jayaprakash,RE Koertzen,3,11,3,11.0,12,187.0
+336023,2007/08,Jaipur,2008-05-17,League,field,runs,65.0,198.0,20.0,N,,BF Bowden,SL Shastri,12,14,14,12.0,31,210.0
+336024,2007/08,Hyderabad,2008-05-18,League,field,runs,25.0,179.0,20.0,N,,BR Doctrove,DJ Harper,2,9,2,9.0,28,168.0
+336025,2007/08,Kolkata,2008-05-18,League,bat,runs,3.0,53.0,8.0,N,D/L,Asad Rauf,K Hariharan,7,1,7,1.0,11,363.0
+336026,2007/08,Bangalore,2008-05-19,League,field,wickets,5.0,155.0,20.0,N,,SJ Davis,GA Pratapkumar,14,3,3,3.0,18,615.0
+336027,2007/08,Kolkata,2008-05-20,League,field,wickets,6.0,148.0,20.0,N,,BG Jerling,RE Koertzen,7,12,12,12.0,11,731.0
+336028,2007/08,Mumbai,2008-05-21,League,field,runs,1.0,190.0,20.0,N,,BF Bowden,GA Pratapkumar,9,11,9,11.0,39,596.0
+336029,2007/08,Chennai,2008-05-21,League,bat,runs,14.0,127.0,20.0,N,,DJ Harper,I Shivram,1,14,14,14.0,19,9.0
+336031,2007/08,Chandigarh,2008-05-23,League,field,wickets,6.0,176.0,20.0,N,,Asad Rauf,SJ Davis,11,2,11,11.0,27,596.0
+336032,2007/08,Delhi,2008-05-24,League,field,wickets,5.0,177.0,20.0,N,,BF Bowden,K Hariharan,3,9,3,3.0,12,306.0
+336033,2007/08,Chennai,2008-05-24,League,bat,runs,10.0,212.0,20.0,N,,DJ Harper,SL Shastri,1,12,12,12.0,19,259.0
+336002,2007/08,Hyderabad,2008-05-25,League,bat,wickets,5.0,166.0,20.0,N,,Asad Rauf,RE Koertzen,2,14,2,14.0,28,514.0
+336035,2007/08,Kolkata,2008-05-25,League,bat,wickets,3.0,175.0,20.0,N,,SJ Davis,I Shivram,7,11,11,7.0,11,696.0
+336036,2007/08,Jaipur,2008-05-26,League,field,wickets,5.0,146.0,20.0,N,,BF Bowden,K Hariharan,12,9,12,12.0,31,655.0
+336037,2007/08,Hyderabad,2008-05-27,League,bat,wickets,7.0,148.0,20.0,N,,BG Jerling,AM Saheba,2,1,2,1.0,28,600.0
+336012,2007/08,Bangalore,2008-05-28,League,field,wickets,9.0,123.0,18.0,N,,BF Bowden,AV Jayaprakash,14,9,9,9.0,18,149.0
+336019,2007/08,Chandigarh,2008-05-28,League,field,runs,41.0,222.0,20.0,N,,SJ Davis,K Hariharan,11,12,12,11.0,27,596.0
+336038,2007/08,Mumbai,2008-05-30,Semi Final,field,runs,105.0,193.0,20.0,N,,BF Bowden,RE Koertzen,3,12,3,12.0,39,620.0
+336039,2007/08,Mumbai,2008-05-31,Semi Final,bat,wickets,9.0,113.0,20.0,N,,Asad Rauf,DJ Harper,1,11,11,1.0,39,363.0
+336040,2007/08,Mumbai,2008-06-01,Final,field,wickets,3.0,164.0,20.0,N,,BF Bowden,RE Koertzen,1,12,12,12.0,8,731.0
+392181,2009,Cape Town,2009-04-18,League,field,runs,19.0,166.0,20.0,N,,BR Doctrove,K Hariharan,1,9,1,9.0,25,619.0
+392182,2009,Cape Town,2009-04-18,League,bat,runs,75.0,134.0,20.0,N,,BR Doctrove,RB Tiffin,14,12,14,14.0,25,499.0
+392183,2009,Cape Town,2009-04-19,League,field,wickets,10.0,54.0,6.0,N,D/L,MR Benson,SD Ranade,3,11,3,3.0,25,181.0
+392184,2009,Cape Town,2009-04-19,League,bat,wickets,8.0,102.0,20.0,N,,MR Benson,BR Doctrove,2,7,7,2.0,25,535.0
+392185,2009,Port Elizabeth,2009-04-20,League,bat,runs,92.0,180.0,20.0,N,,BG Jerling,SJA Taufel,14,1,1,1.0,35,362.0
+392186,2009,Durban,2009-04-21,League,field,runs,11.0,69.0,9.2,N,D/L,DJ Harper,SD Ranade,11,7,7,7.0,17,135.0
+392188,2009,Cape Town,2009-04-22,League,bat,runs,24.0,185.0,20.0,N,,M Erasmus,AM Saheba,14,2,2,2.0,25,35.0
+392189,2009,Durban,2009-04-23,League,bat,runs,9.0,190.0,20.0,N,,BR Doctrove,SJA Taufel,1,3,3,3.0,17,33.0
+392190,2009,Cape Town,2009-04-23,League,field,tie,,151.0,20.0,Y,,MR Benson,M Erasmus,7,12,7,12.0,25,731.0
+392191,2009,Durban,2009-04-24,League,bat,wickets,7.0,169.0,20.0,N,,BR Doctrove,TH Wijewardene,14,11,14,11.0,17,543.0
+392192,2009,Durban,2009-04-25,League,bat,runs,12.0,169.0,20.0,N,,HDPK Dharmasena,SJA Taufel,2,9,2,2.0,17,485.0
+392194,2009,Port Elizabeth,2009-04-26,League,bat,wickets,6.0,150.0,20.0,N,,S Asnani,BG Jerling,14,3,14,3.0,35,680.0
+392195,2009,Cape Town,2009-04-26,League,bat,runs,27.0,140.0,20.0,N,,M Erasmus,K Hariharan,11,12,11,11.0,25,305.0
+392196,2009,Durban,2009-04-27,League,field,wickets,6.0,166.0,20.0,N,,IL Howell,TH Wijewardene,1,2,2,2.0,17,230.0
+392197,2009,Port Elizabeth,2009-04-27,League,bat,runs,92.0,188.0,20.0,N,,BG Jerling,RB Tiffin,7,9,9,9.0,35,619.0
+392198,2009,Centurion,2009-04-28,League,bat,wickets,5.0,144.0,20.0,N,,GAV Baxter,RE Koertzen,3,12,3,12.0,37,731.0
+392199,2009,Durban,2009-04-29,League,bat,wickets,5.0,140.0,20.0,N,,MR Benson,TH Wijewardene,14,7,7,14.0,17,411.0
+392200,2009,Durban,2009-04-29,League,bat,runs,3.0,120.0,20.0,N,,MR Benson,SL Shastri,11,9,11,11.0,17,305.0
+392201,2009,Centurion,2009-04-30,League,field,wickets,6.0,149.0,20.0,N,,GAV Baxter,AM Saheba,2,3,3,3.0,37,185.0
+392202,2009,Centurion,2009-04-30,League,field,runs,38.0,165.0,20.0,N,,GAV Baxter,RE Koertzen,1,12,12,1.0,37,600.0
+392203,2009,East London,2009-05-01,League,bat,runs,9.0,149.0,20.0,N,,M Erasmus,SK Tarapore,7,9,9,9.0,6,281.0
+392204,2009,Durban,2009-05-01,League,bat,runs,8.0,146.0,20.0,N,,HDPK Dharmasena,S Ravi,14,11,14,14.0,17,740.0
+392205,2009,Port Elizabeth,2009-05-02,League,bat,wickets,3.0,142.0,20.0,N,,S Asnani,BG Jerling,2,12,2,12.0,35,731.0
+392206,2009,Johannesburg,2009-05-02,League,field,runs,18.0,164.0,20.0,N,,DJ Harper,RE Koertzen,1,3,3,1.0,24,586.0
+392207,2009,Port Elizabeth,2009-05-03,League,bat,wickets,6.0,154.0,20.0,N,,S Asnani,MR Benson,11,7,7,11.0,35,187.0
+392208,2009,Johannesburg,2009-05-03,League,bat,wickets,9.0,150.0,20.0,N,,RE Koertzen,TH Wijewardene,14,9,9,14.0,24,270.0
+392209,2009,East London,2009-05-04,League,bat,runs,78.0,179.0,20.0,N,,BR Doctrove,M Erasmus,1,2,1,1.0,6,408.0
+392210,2009,Durban,2009-05-05,League,field,runs,78.0,212.0,20.0,N,,SS Hazare,IL Howell,11,12,11,12.0,17,210.0
+392211,2009,Durban,2009-05-05,League,bat,wickets,9.0,155.0,20.0,N,,GAV Baxter,IL Howell,3,7,7,3.0,17,208.0
+392212,2009,Centurion,2009-05-06,League,bat,runs,19.0,146.0,20.0,N,,MR Benson,HDPK Dharmasena,2,9,2,2.0,37,524.0
+392213,2009,Centurion,2009-05-07,League,field,wickets,7.0,106.0,20.0,N,,K Hariharan,DJ Harper,14,12,12,12.0,37,18.0
+392214,2009,Centurion,2009-05-07,League,bat,runs,12.0,187.0,18.0,N,D/L,DJ Harper,TH Wijewardene,1,11,1,1.0,37,398.0
+392215,2009,East London,2009-05-08,League,bat,wickets,7.0,117.0,20.0,N,,M Erasmus,SK Tarapore,3,9,9,3.0,6,14.0
+392216,2009,Kimberley,2009-05-09,League,field,wickets,3.0,169.0,20.0,N,,GAV Baxter,AM Saheba,2,11,11,11.0,7,187.0
+392217,2009,Kimberley,2009-05-09,League,bat,wickets,7.0,141.0,20.0,N,,GAV Baxter,HDPK Dharmasena,1,12,12,1.0,7,560.0
+392218,2009,Port Elizabeth,2009-05-10,League,bat,runs,16.0,158.0,20.0,N,,BR Doctrove,BG Jerling,14,9,9,9.0,35,281.0
+392219,2009,Johannesburg,2009-05-10,League,field,wickets,7.0,124.0,20.0,N,,SL Shastri,RB Tiffin,3,7,3,3.0,24,11.0
+392220,2009,Kimberley,2009-05-11,League,bat,runs,53.0,167.0,20.0,N,,GAV Baxter,HDPK Dharmasena,2,12,2,2.0,7,191.0
+392221,2009,Centurion,2009-05-12,League,field,wickets,6.0,174.0,20.0,N,,M Erasmus,SS Hazare,14,7,14,14.0,37,350.0
+392222,2009,Centurion,2009-05-12,League,bat,wickets,8.0,120.0,20.0,N,,SS Hazare,RE Koertzen,11,9,11,9.0,37,235.0
+392223,2009,Durban,2009-05-13,League,field,runs,12.0,174.0,20.0,N,,DJ Harper,SL Shastri,2,3,2,3.0,17,496.0
+392224,2009,Durban,2009-05-14,League,bat,wickets,2.0,130.0,20.0,N,,BR Doctrove,DJ Harper,14,1,1,14.0,17,350.0
+392225,2009,Durban,2009-05-14,League,bat,runs,2.0,146.0,20.0,N,,BR Doctrove,DJ Harper,9,12,12,12.0,17,603.0
+392226,2009,Bloemfontein,2009-05-15,League,field,wickets,6.0,121.0,20.0,N,,HDPK Dharmasena,IL Howell,3,11,11,11.0,26,104.0
+392227,2009,Port Elizabeth,2009-05-16,League,bat,wickets,7.0,148.0,20.0,N,,SK Tarapore,SJA Taufel,1,9,9,1.0,35,398.0
+392228,2009,Johannesburg,2009-05-16,League,field,wickets,6.0,161.0,20.0,N,,RE Koertzen,S Ravi,2,7,2,2.0,24,524.0
+392229,2009,Johannesburg,2009-05-17,League,field,runs,1.0,135.0,20.0,N,,S Ravi,RB Tiffin,2,11,2,11.0,24,740.0
+392230,2009,Bloemfontein,2009-05-17,League,bat,runs,14.0,151.0,20.0,N,,SS Hazare,IL Howell,3,12,3,3.0,26,33.0
+392231,2009,Centurion,2009-05-18,League,bat,wickets,7.0,189.0,20.0,N,,SJA Taufel,RB Tiffin,1,7,1,7.0,37,117.0
+392232,2009,Johannesburg,2009-05-19,League,bat,wickets,7.0,135.0,20.0,N,,IL Howell,RB Tiffin,14,3,3,14.0,24,270.0
+392233,2009,Durban,2009-05-20,League,field,wickets,4.0,102.0,20.0,N,,BG Jerling,SJA Taufel,7,12,7,7.0,17,349.0
+392234,2009,Durban,2009-05-20,League,bat,runs,24.0,117.0,20.0,N,,BG Jerling,SJA Taufel,1,11,1,1.0,17,362.0
+392235,2009,Centurion,2009-05-21,League,field,wickets,4.0,166.0,20.0,N,,IL Howell,S Ravi,3,9,3,3.0,37,701.0
+392236,2009,Centurion,2009-05-21,League,bat,runs,12.0,171.0,20.0,N,,IL Howell,S Ravi,14,2,14,14.0,37,396.0
+392237,2009,Centurion,2009-05-22,Semi Final,field,wickets,6.0,154.0,20.0,N,,BR Doctrove,DJ Harper,3,2,2,2.0,37,35.0
+392238,2009,Johannesburg,2009-05-23,Semi Final,field,wickets,6.0,147.0,20.0,N,,RE Koertzen,SJA Taufel,14,1,14,14.0,24,396.0
+392239,2009,Johannesburg,2009-05-24,Final,field,runs,6.0,144.0,20.0,N,,RE Koertzen,SJA Taufel,14,2,14,2.0,24,9.0
+419106,2009/10,Mumbai,2010-03-12,League,field,runs,11.0,162.0,20.0,N,,RE Koertzen,RB Tiffin,2,7,2,7.0,8,40.0
+419107,2009/10,Mumbai,2010-03-13,League,bat,runs,4.0,213.0,20.0,N,,RE Koertzen,RB Tiffin,9,12,9,9.0,5,731.0
+419108,2009/10,Chandigarh,2010-03-13,League,field,wickets,5.0,143.0,20.0,N,,BR Doctrove,S Ravi,11,3,3,3.0,27,208.0
+419109,2009/10,Kolkata,2010-03-14,League,field,wickets,7.0,136.0,20.0,N,,HDPK Dharmasena,AM Saheba,7,14,7,7.0,11,397.0
+419110,2009/10,Chennai,2010-03-14,League,bat,runs,31.0,191.0,20.0,N,,K Hariharan,DJ Harper,1,2,2,2.0,19,722.0
+419111,2009/10,Ahmedabad,2010-03-15,League,field,wickets,6.0,142.0,20.0,N,,BG Jerling,RE Koertzen,12,3,3,3.0,29,701.0
+419112,2009/10,Bangalore,2010-03-16,League,bat,wickets,8.0,204.0,20.0,N,,S Das,DJ Harper,14,11,11,14.0,18,270.0
+419113,2009/10,Kolkata,2010-03-16,League,bat,runs,55.0,165.0,20.0,N,,HDPK Dharmasena,AM Saheba,7,1,1,1.0,11,408.0
+419114,2009/10,Delhi,2010-03-17,League,field,runs,98.0,219.0,20.0,N,,BR Doctrove,SK Tarapore,3,9,3,9.0,12,619.0
+419115,2009/10,Bangalore,2010-03-18,League,field,wickets,10.0,93.0,20.0,N,,K Hariharan,DJ Harper,14,12,14,14.0,18,270.0
+419116,2009/10,Delhi,2010-03-19,League,bat,wickets,5.0,186.0,20.0,N,,BR Doctrove,SK Tarapore,3,1,3,1.0,12,398.0
+419117,2009/10,Cuttack,2010-03-19,League,field,runs,6.0,171.0,20.0,N,,BF Bowden,M Erasmus,2,11,11,2.0,2,19.0
+419118,2009/10,Ahmedabad,2010-03-20,League,bat,runs,34.0,169.0,20.0,N,,RE Koertzen,RB Tiffin,12,7,12,12.0,29,25.0
+419119,2009/10,Mumbai,2010-03-20,League,bat,wickets,7.0,152.0,20.0,N,,HDPK Dharmasena,SS Hazare,9,14,9,14.0,5,270.0
+419120,2009/10,Cuttack,2010-03-21,League,bat,runs,10.0,172.0,20.0,N,,BF Bowden,M Erasmus,2,3,2,2.0,2,19.0
+419121,2009/10,Chennai,2010-03-21,League,field,tie,,137.0,20.0,Y,,K Hariharan,DJ Harper,1,11,1,11.0,19,257.0
+419122,2009/10,Mumbai,2010-03-22,League,bat,wickets,7.0,156.0,20.0,N,,SS Hazare,SJA Taufel,9,7,7,9.0,5,619.0
+419123,2009/10,Bangalore,2010-03-23,League,field,runs,36.0,172.0,20.0,N,,RE Koertzen,RB Tiffin,14,1,1,14.0,18,550.0
+419124,2009/10,Chandigarh,2010-03-24,League,field,runs,31.0,184.0,20.0,N,,BR Doctrove,SK Tarapore,11,12,11,12.0,27,37.0
+419125,2009/10,Mumbai,2010-03-25,League,field,wickets,5.0,181.0,20.0,N,,AM Saheba,BF Bowden,1,9,9,9.0,5,619.0
+419128,2009/10,Bangalore,2010-03-25,League,field,runs,17.0,184.0,20.0,N,,BG Jerling,RE Koertzen,14,3,14,3.0,18,316.0
+419126,2009/10,Ahmedabad,2010-03-26,League,bat,wickets,8.0,149.0,20.0,N,,HDPK Dharmasena,SJA Taufel,12,2,2,12.0,29,731.0
+419127,2009/10,Chandigarh,2010-03-27,League,bat,runs,39.0,184.0,20.0,N,,BR Doctrove,S Ravi,11,7,7,7.0,27,397.0
+419129,2009/10,Ahmedabad,2010-03-28,League,bat,runs,17.0,178.0,20.0,N,,SS Hazare,SJA Taufel,12,1,12,12.0,29,449.0
+419130,2009/10,Mumbai,2010-03-28,League,field,runs,41.0,173.0,20.0,N,,S Das,K Hariharan,2,9,2,9.0,8,235.0
+419131,2009/10,Delhi,2010-03-29,League,bat,runs,40.0,178.0,20.0,N,,SS Hazare,SJA Taufel,3,7,3,3.0,12,161.0
+419132,2009/10,Mumbai,2010-03-30,League,field,wickets,4.0,164.0,20.0,N,,BR Doctrove,SK Tarapore,9,11,9,9.0,5,604.0
+419133,2009/10,Chennai,2010-03-31,League,bat,wickets,5.0,162.0,20.0,N,,BG Jerling,RE Koertzen,1,14,14,1.0,19,370.0
+419134,2009/10,Delhi,2010-03-31,League,bat,runs,67.0,189.0,20.0,N,,HDPK Dharmasena,SJA Taufel,3,12,3,3.0,12,306.0
+419135,2009/10,Kolkata,2010-04-01,League,bat,runs,24.0,182.0,20.0,N,,K Hariharan,DJ Harper,7,2,7,7.0,11,590.0
+419136,2009/10,Chandigarh,2010-04-02,League,bat,wickets,6.0,182.0,20.0,N,,BF Bowden,M Erasmus,11,14,11,14.0,27,320.0
+419137,2009/10,Chennai,2010-04-03,League,bat,runs,23.0,247.0,20.0,N,,RE Koertzen,RB Tiffin,1,12,1,1.0,19,370.0
+419138,2009/10,Mumbai,2010-04-03,League,bat,runs,63.0,179.0,20.0,N,,BR Doctrove,S Ravi,9,2,9,9.0,5,68.0
+419139,2009/10,Kolkata,2010-04-04,League,bat,wickets,8.0,201.0,20.0,N,,S Asnani,DJ Harper,7,11,7,11.0,11,187.0
+419140,2009/10,Delhi,2010-04-04,League,bat,runs,37.0,185.0,20.0,N,,BF Bowden,M Erasmus,3,14,3,3.0,12,476.0
+419141,2009/10,Nagpur,2010-04-05,League,bat,runs,2.0,160.0,20.0,N,,HDPK Dharmasena,SJA Taufel,2,12,12,12.0,38,603.0
+419142,2009/10,Chennai,2010-04-06,League,bat,runs,24.0,166.0,20.0,N,,S Asnani,DJ Harper,1,9,1,1.0,19,600.0
+419143,2009/10,Jaipur,2010-04-07,League,bat,wickets,9.0,154.0,20.0,N,,S Ravi,SK Tarapore,12,11,11,12.0,31,391.0
+419144,2009/10,Kolkata,2010-04-07,League,bat,runs,14.0,182.0,20.0,N,,BG Jerling,RE Koertzen,7,3,7,7.0,11,590.0
+419145,2009/10,Bangalore,2010-04-08,League,field,wickets,7.0,185.0,20.0,N,,S Asnani,DJ Harper,14,2,2,2.0,18,679.0
+419146,2009/10,Chandigarh,2010-04-09,League,bat,wickets,6.0,155.0,20.0,N,,M Erasmus,AM Saheba,11,9,9,11.0,27,305.0
+419147,2009/10,Nagpur,2010-04-10,League,bat,wickets,6.0,139.0,20.0,N,,HDPK Dharmasena,SJA Taufel,2,1,1,2.0,38,526.0
+419148,2009/10,Bangalore,2010-04-10,League,field,wickets,7.0,161.0,20.0,N,,K Hariharan,DJ Harper,14,7,14,14.0,18,514.0
+419149,2009/10,Delhi,2010-04-11,League,bat,wickets,7.0,112.0,20.0,N,,BF Bowden,AM Saheba,3,11,3,11.0,12,484.0
+419150,2009/10,Jaipur,2010-04-11,League,field,runs,37.0,175.0,20.0,N,,BR Doctrove,SK Tarapore,12,9,12,9.0,31,619.0
+419151,2009/10,Nagpur,2010-04-12,League,field,runs,13.0,152.0,20.0,N,,RE Koertzen,RB Tiffin,2,14,14,2.0,38,236.0
+419152,2009/10,Mumbai,2010-04-13,League,bat,runs,39.0,184.0,20.0,N,,S Asnani,DJ Harper,9,3,9,9.0,5,301.0
+419153,2009/10,Chennai,2010-04-13,League,bat,wickets,9.0,140.0,20.0,N,,SS Hazare,SJA Taufel,1,7,7,1.0,19,495.0
+419154,2009/10,Jaipur,2010-04-14,League,bat,wickets,5.0,131.0,20.0,N,,BR Doctrove,S Ravi,12,14,12,14.0,31,320.0
+419155,2009/10,Chennai,2010-04-15,League,bat,wickets,6.0,113.0,20.0,N,,HDPK Dharmasena,SS Hazare,1,3,1,3.0,19,208.0
+419156,2009/10,Dharamsala,2010-04-16,League,field,wickets,5.0,175.0,20.0,N,,M Erasmus,AM Saheba,11,2,2,2.0,14,524.0
+419157,2009/10,Bangalore,2010-04-17,League,field,runs,57.0,192.0,20.0,N,,HDPK Dharmasena,SJA Taufel,14,9,14,9.0,18,501.0
+419158,2009/10,Kolkata,2010-04-17,League,bat,wickets,8.0,133.0,20.0,N,,BG Jerling,RB Tiffin,7,12,12,7.0,11,264.0
+419159,2009/10,Dharamsala,2010-04-18,League,field,wickets,6.0,193.0,20.0,N,,BF Bowden,AM Saheba,11,1,1,1.0,14,408.0
+419160,2009/10,Delhi,2010-04-18,League,bat,runs,11.0,146.0,20.0,N,,BR Doctrove,SK Tarapore,3,2,2,2.0,12,19.0
+419161,2009/10,Kolkata,2010-04-19,League,bat,wickets,9.0,134.0,20.0,N,,BG Jerling,RE Koertzen,7,9,9,7.0,11,357.0
+419162,2009/10,Mumbai,2010-04-21,Semi Final,bat,runs,35.0,185.0,20.0,N,,BR Doctrove,RB Tiffin,14,9,9,9.0,8,301.0
+419163,2009/10,Mumbai,2010-04-22,Semi Final,bat,runs,38.0,143.0,20.0,N,,BR Doctrove,RB Tiffin,1,2,1,1.0,8,165.0
+419164,2009/10,Mumbai,2010-04-24,3rd Place Play-Off,bat,wickets,9.0,83.0,20.0,N,,RE Koertzen,SJA Taufel,14,2,2,14.0,8,9.0
+419165,2009/10,Mumbai,2010-04-25,Final,bat,runs,22.0,169.0,20.0,N,,RE Koertzen,SJA Taufel,1,9,1,1.0,8,600.0
+501198,2011,Chennai,2011-04-08,League,bat,runs,2.0,154.0,20.0,N,,BR Doctrove,PR Reiffel,1,7,1,1.0,19,557.0
+501199,2011,Hyderabad,2011-04-09,League,field,wickets,8.0,138.0,20.0,N,,RE Koertzen,SK Tarapore,2,12,12,12.0,28,602.0
+501200,2011,Kochi,2011-04-09,League,bat,wickets,6.0,162.0,20.0,N,,HDPK Dharmasena,K Hariharan,6,14,6,14.0,23,33.0
+501201,2011,Delhi,2011-04-10,League,bat,wickets,8.0,96.0,20.0,N,,AM Saheba,RB Tiffin,3,9,3,9.0,12,604.0
+501202,2011,Mumbai,2011-04-10,League,bat,wickets,7.0,113.0,20.0,N,,BR Doctrove,PR Reiffel,10,11,11,10.0,8,589.0
+501203,2011,Kolkata,2011-04-11,League,bat,runs,9.0,164.0,20.0,N,,RE Koertzen,SK Tarapore,7,2,7,7.0,11,270.0
+501204,2011,Jaipur,2011-04-12,League,bat,wickets,6.0,152.0,20.0,N,,Aleem Dar,RB Tiffin,12,3,3,12.0,31,603.0
+501205,2011,Bangalore,2011-04-12,League,field,wickets,9.0,141.0,20.0,N,,HDPK Dharmasena,AL Hill,14,9,9,9.0,18,619.0
+501206,2011,Chandigarh,2011-04-13,League,field,wickets,6.0,189.0,20.0,N,,Asad Rauf,SL Shastri,11,1,11,11.0,27,475.0
+501207,2011,Mumbai,2011-04-13,League,bat,wickets,4.0,149.0,20.0,N,,S Asnani,PR Reiffel,10,6,6,10.0,8,380.0
+501208,2011,Hyderabad,2011-04-14,League,field,runs,33.0,176.0,20.0,N,,RE Koertzen,S Ravi,2,14,14,2.0,28,196.0
+501209,2011,Jaipur,2011-04-15,League,field,wickets,9.0,160.0,20.0,N,,Aleem Dar,SS Hazare,12,7,7,7.0,31,208.0
+501210,2011,Mumbai,2011-04-15,League,field,wickets,8.0,183.0,20.0,N,,BR Doctrove,PR Reiffel,9,6,6,6.0,39,111.0
+501211,2011,Chennai,2011-04-16,League,bat,runs,21.0,184.0,20.0,N,,HDPK Dharmasena,AL Hill,1,14,1,1.0,19,383.0
+501212,2011,Hyderabad,2011-04-16,League,field,wickets,8.0,166.0,20.0,N,,RE Koertzen,S Ravi,2,11,11,11.0,28,475.0
+501213,2011,Mumbai,2011-04-17,League,field,wickets,3.0,188.0,20.0,N,,Asad Rauf,AM Saheba,10,3,3,3.0,8,740.0
+501214,2011,Kolkata,2011-04-17,League,field,wickets,8.0,82.0,20.0,N,,Aleem Dar,RB Tiffin,7,12,7,7.0,11,336.0
+501215,2011,Kochi,2011-04-18,League,field,wickets,7.0,135.0,17.0,N,D/L,K Hariharan,AL Hill,6,1,6,6.0,23,111.0
+501216,2011,Delhi,2011-04-19,League,bat,runs,16.0,169.0,20.0,N,,PR Reiffel,RJ Tucker,3,2,2,2.0,12,576.0
+501218,2011,Mumbai,2011-04-20,League,bat,wickets,7.0,119.0,20.0,N,,Asad Rauf,AM Saheba,9,10,10,9.0,39,400.0
+501219,2011,Kolkata,2011-04-20,League,field,runs,6.0,133.0,20.0,N,,Aleem Dar,RB Tiffin,7,6,7,6.0,11,187.0
+501220,2011,Chandigarh,2011-04-21,League,field,runs,48.0,196.0,20.0,N,,S Asnani,PR Reiffel,11,12,12,11.0,27,596.0
+501221,2011,Mumbai,2011-04-22,League,field,runs,8.0,165.0,20.0,N,,Asad Rauf,AM Saheba,9,1,1,9.0,39,235.0
+501222,2011,Kolkata,2011-04-22,League,field,wickets,9.0,172.0,20.0,N,,SS Hazare,RB Tiffin,7,14,14,14.0,11,135.0
+501223,2011,Delhi,2011-04-23,League,field,runs,29.0,232.0,20.0,N,,S Asnani,RE Koertzen,3,11,11,3.0,12,161.0
+501224,2011,Hyderabad,2011-04-24,League,field,runs,37.0,173.0,20.0,N,,HDPK Dharmasena,AL Hill,2,9,2,9.0,28,604.0
+501225,2011,Jaipur,2011-04-24,League,field,wickets,8.0,110.0,20.0,N,,BR Doctrove,SK Tarapore,12,6,12,12.0,31,603.0
+501226,2011,Chennai,2011-04-25,League,field,runs,25.0,143.0,20.0,N,,Aleem Dar,RB Tiffin,1,10,10,1.0,19,383.0
+501227,2011,Delhi,2011-04-26,League,field,wickets,3.0,161.0,20.0,N,,S Asnani,RJ Tucker,3,14,14,14.0,12,699.0
+501228,2011,Mumbai,2011-04-27,League,bat,wickets,8.0,142.0,20.0,N,,Asad Rauf,SL Shastri,10,1,10,1.0,8,165.0
+501229,2011,Kochi,2011-04-27,League,field,runs,55.0,130.0,20.0,N,,HDPK Dharmasena,AL Hill,6,2,6,2.0,23,241.0
+501230,2011,Delhi,2011-04-28,League,field,runs,17.0,149.0,20.0,N,,PR Reiffel,RJ Tucker,3,7,3,7.0,12,397.0
+501231,2011,Jaipur,2011-04-29,League,field,wickets,7.0,95.0,20.0,N,,Asad Rauf,SK Tarapore,12,9,12,12.0,31,252.0
+501232,2011,Bangalore,2011-04-29,League,field,runs,26.0,182.0,20.0,N,,Aleem Dar,SS Hazare,14,10,10,14.0,18,699.0
+501233,2011,Kochi,2011-04-30,League,bat,runs,38.0,158.0,20.0,N,,HDPK Dharmasena,AL Hill,6,3,3,3.0,23,701.0
+501234,2011,Kolkata,2011-04-30,League,field,wickets,8.0,120.0,20.0,N,,AM Saheba,SL Shastri,7,11,7,7.0,11,249.0
+501235,2011,Jaipur,2011-05-01,League,field,wickets,6.0,144.0,20.0,N,,SK Tarapore,SJA Taufel,12,10,12,12.0,31,350.0
+501236,2011,Chennai,2011-05-01,League,bat,runs,19.0,166.0,20.0,N,,Aleem Dar,RB Tiffin,1,2,1,1.0,19,259.0
+501237,2011,Mumbai,2011-05-02,League,field,runs,23.0,160.0,20.0,N,,HDPK Dharmasena,PR Reiffel,9,11,11,9.0,39,301.0
+501238,2011,Delhi,2011-05-02,League,field,wickets,7.0,141.0,20.0,N,,Asad Rauf,SL Shastri,3,6,6,6.0,12,466.0
+501239,2011,Hyderabad,2011-05-03,League,field,runs,20.0,170.0,20.0,N,,S Asnani,RJ Tucker,2,7,2,7.0,28,731.0
+501240,2011,Chennai,2011-05-04,League,bat,wickets,8.0,148.0,20.0,N,,SS Hazare,RB Tiffin,1,12,12,1.0,19,383.0
+501241,2011,Mumbai,2011-05-04,League,field,runs,21.0,161.0,20.0,N,,HDPK Dharmasena,SJA Taufel,10,9,10,9.0,8,510.0
+501242,2011,Kochi,2011-05-05,League,field,runs,17.0,157.0,20.0,N,,S Ravi,RJ Tucker,6,7,7,6.0,23,117.0
+501243,2011,Hyderabad,2011-05-05,League,field,wickets,4.0,176.0,20.0,N,,Asad Rauf,AM Saheba,2,3,3,3.0,28,701.0
+501244,2011,Bangalore,2011-05-06,League,field,runs,85.0,206.0,20.0,N,,Aleem Dar,RB Tiffin,14,11,11,14.0,18,135.0
+501245,2011,Kolkata,2011-05-07,League,bat,runs,10.0,52.0,10.0,N,D/L,Asad Rauf,PR Reiffel,7,1,1,7.0,11,249.0
+501246,2011,Mumbai,2011-05-07,League,field,runs,32.0,179.0,20.0,N,,K Hariharan,SJA Taufel,9,3,3,9.0,39,68.0
+501247,2011,Bangalore,2011-05-08,League,bat,wickets,9.0,126.0,20.0,N,,Aleem Dar,SS Hazare,14,6,6,14.0,18,135.0
+501248,2011,Chandigarh,2011-05-08,League,bat,wickets,5.0,120.0,20.0,N,,SK Tarapore,RJ Tucker,11,10,11,10.0,27,510.0
+501249,2011,Jaipur,2011-05-09,League,field,runs,63.0,197.0,20.0,N,,K Hariharan,SJA Taufel,12,1,12,1.0,31,370.0
+501250,2011,Hyderabad,2011-05-10,League,bat,wickets,6.0,137.0,20.0,N,,Asad Rauf,AM Saheba,2,10,2,10.0,28,406.0
+501251,2011,Chandigarh,2011-05-10,League,field,runs,76.0,164.0,20.0,N,,SK Tarapore,RJ Tucker,11,9,9,11.0,27,108.0
+501252,2011,Jaipur,2011-05-11,League,field,wickets,9.0,147.0,20.0,N,,HDPK Dharmasena,K Hariharan,12,14,14,14.0,31,558.0
+501253,2011,Chennai,2011-05-12,League,bat,runs,18.0,177.0,20.0,N,,AM Saheba,SL Shastri,1,3,1,1.0,19,408.0
+501254,2011,Indore,2011-05-13,League,field,wickets,6.0,179.0,20.0,N,,S Asnani,RJ Tucker,6,11,11,11.0,15,306.0
+501255,2011,Bangalore,2011-05-14,League,field,wickets,4.0,102.0,13.0,N,D/L,RE Koertzen,RB Tiffin,14,7,14,14.0,18,135.0
+501256,2011,Mumbai,2011-05-14,League,bat,runs,10.0,136.0,20.0,N,,S Ravi,SK Tarapore,9,2,2,2.0,39,11.0
+501257,2011,Dharamsala,2011-05-15,League,field,runs,29.0,171.0,20.0,N,,Asad Rauf,SL Shastri,11,3,3,11.0,14,484.0
+501258,2011,Indore,2011-05-15,League,field,wickets,8.0,98.0,20.0,N,,PR Reiffel,RJ Tucker,6,12,6,6.0,15,117.0
+501259,2011,Mumbai,2011-05-16,League,field,wickets,6.0,137.0,20.0,N,,S Ravi,SK Tarapore,10,2,2,2.0,8,11.0
+501260,2011,Dharamsala,2011-05-17,League,bat,runs,111.0,233.0,20.0,N,,Asad Rauf,AM Saheba,11,14,11,11.0,14,35.0
+501261,2011,Chennai,2011-05-18,League,bat,runs,11.0,153.0,20.0,N,,HDPK Dharmasena,RE Koertzen,1,6,1,1.0,19,721.0
+501262,2011,Mumbai,2011-05-19,League,field,wickets,7.0,119.0,20.0,N,,S Ravi,SJA Taufel,10,7,7,7.0,8,731.0
+501263,2011,Mumbai,2011-05-20,League,bat,wickets,10.0,134.0,20.0,N,,RE Koertzen,PR Reiffel,9,12,9,12.0,39,620.0
+501264,2011,Dharamsala,2011-05-21,League,field,runs,82.0,199.0,20.0,N,,Asad Rauf,AM Saheba,11,2,11,2.0,14,562.0
+501265,2011,Delhi,2011-05-21,League,bat,no result,,,,N,,SS Hazare,RJ Tucker,3,10,3,,12,
+501266,2011,Bangalore,2011-05-22,League,field,wickets,8.0,129.0,20.0,N,,K Hariharan,RE Koertzen,14,1,14,14.0,18,135.0
+501267,2011,Kolkata,2011-05-22,League,field,wickets,5.0,176.0,20.0,N,,SK Tarapore,SJA Taufel,7,9,9,9.0,11,269.0
+501268,2011,Mumbai,2011-05-24,Qualifier 1,field,wickets,6.0,176.0,20.0,N,,Asad Rauf,SJA Taufel,14,1,1,1.0,39,600.0
+501269,2011,Mumbai,2011-05-25,Elimination Final,field,wickets,4.0,148.0,20.0,N,,Asad Rauf,SJA Taufel,9,7,9,9.0,39,400.0
+501270,2011,Chennai,2011-05-27,Qualifier 2,field,runs,43.0,186.0,20.0,N,,Asad Rauf,SJA Taufel,14,9,9,14.0,19,135.0
+501271,2011,Chennai,2011-05-28,Final,bat,runs,58.0,206.0,20.0,N,,Asad Rauf,SJA Taufel,1,14,1,1.0,19,370.0
+548306,2012,Chennai,2012-04-04,League,field,wickets,8.0,113.0,20.0,N,,JD Cloete,SJA Taufel,1,9,9,9.0,19,521.0
+548307,2012,Kolkata,2012-04-05,League,field,wickets,8.0,98.0,12.0,N,,S Asnani,HDPK Dharmasena,7,3,3,3.0,11,245.0
+548308,2012,Mumbai,2012-04-06,League,field,runs,28.0,130.0,20.0,N,,AK Chaudhary,SJA Taufel,9,10,9,10.0,39,618.0
+548309,2012,Jaipur,2012-04-06,League,field,runs,31.0,192.0,20.0,N,,BF Bowden,SK Tarapore,12,11,11,12.0,31,53.0
+548310,2012,Bangalore,2012-04-07,League,field,runs,20.0,158.0,20.0,N,,S Asnani,S Ravi,14,3,3,14.0,18,33.0
+548311,2012,Visakhapatnam,2012-04-07,League,field,runs,74.0,194.0,20.0,N,,JD Cloete,HDPK Dharmasena,2,1,2,1.0,9,516.0
+548312,2012,Jaipur,2012-04-08,League,field,runs,22.0,165.0,20.0,N,,BF Bowden,VA Kulkarni,12,7,7,12.0,31,117.0
+548313,2012,Pune,2012-04-08,League,bat,runs,22.0,167.0,20.0,N,,S Das,SJA Taufel,10,11,10,10.0,36,402.0
+548314,2012,Visakhapatnam,2012-04-09,League,bat,wickets,5.0,139.0,20.0,N,,AK Chaudhary,JD Cloete,2,9,2,9.0,9,524.0
+548315,2012,Bangalore,2012-04-10,League,field,runs,42.0,166.0,20.0,N,,S Ravi,RJ Tucker,14,7,14,7.0,18,336.0
+548316,2012,Delhi,2012-04-10,League,field,wickets,8.0,111.0,20.0,N,,Asad Rauf,SK Tarapore,3,1,3,3.0,12,361.0
+548317,2012,Mumbai,2012-04-11,League,field,runs,27.0,198.0,20.0,N,,Aleem Dar,BNJ Oxenford,9,12,12,9.0,39,301.0
+548318,2012,Chennai,2012-04-12,League,bat,wickets,5.0,206.0,20.0,N,,HDPK Dharmasena,RJ Tucker,1,14,14,1.0,19,202.0
+548319,2012,Chandigarh,2012-04-12,League,field,wickets,7.0,116.0,20.0,N,,VA Kulkarni,SK Tarapore,11,10,11,11.0,27,39.0
+548320,2012,Kolkata,2012-04-13,League,bat,wickets,5.0,132.0,20.0,N,,Asad Rauf,S Asnani,7,12,12,7.0,11,644.0
+548322,2012,Pune,2012-04-14,League,bat,wickets,7.0,156.0,20.0,N,,Aleem Dar,BNJ Oxenford,10,1,1,10.0,36,263.0
+548323,2012,Kolkata,2012-04-15,League,field,runs,2.0,135.0,20.0,N,,Asad Rauf,S Asnani,7,11,7,11.0,11,617.0
+548324,2012,Bangalore,2012-04-15,League,bat,runs,59.0,196.0,20.0,N,,JD Cloete,RJ Tucker,14,12,12,12.0,18,53.0
+548325,2012,Mumbai,2012-04-16,League,field,wickets,7.0,93.0,20.0,N,,BF Bowden,SK Tarapore,9,3,3,3.0,39,571.0
+548326,2012,Jaipur,2012-04-17,League,bat,wickets,5.0,197.0,20.0,N,,Aleem Dar,BNJ Oxenford,12,2,2,12.0,31,117.0
+548327,2012,Bangalore,2012-04-17,League,bat,wickets,6.0,183.0,20.0,N,,S Asnani,S Das,14,10,10,14.0,18,135.0
+548328,2012,Chandigarh,2012-04-18,League,bat,wickets,8.0,125.0,20.0,N,,JD Cloete,RJ Tucker,11,7,11,7.0,27,208.0
+548321,2012,Delhi,2012-04-19,League,bat,wickets,5.0,158.0,20.0,N,,BF Bowden,SK Tarapore,3,2,2,3.0,12,320.0
+548330,2012,Chennai,2012-04-19,League,field,runs,13.0,165.0,20.0,N,,Asad Rauf,S Das,1,10,10,1.0,19,318.0
+548331,2012,Chandigarh,2012-04-20,League,field,wickets,5.0,164.0,20.0,N,,S Ravi,RJ Tucker,11,14,14,14.0,27,135.0
+548332,2012,Chennai,2012-04-21,League,bat,wickets,7.0,147.0,20.0,N,,Aleem Dar,BNJ Oxenford,1,12,12,1.0,19,202.0
+548333,2012,Delhi,2012-04-21,League,field,runs,20.0,193.0,20.0,N,,Asad Rauf,S Das,3,10,3,10.0,12,590.0
+548334,2012,Mumbai,2012-04-22,League,bat,wickets,6.0,164.0,20.0,N,,S Ravi,RJ Tucker,9,11,9,11.0,39,596.0
+548335,2012,Cuttack,2012-04-22,League,field,wickets,5.0,127.0,20.0,N,,BF Bowden,SK Tarapore,2,7,7,7.0,2,104.0
+548336,2012,Jaipur,2012-04-23,League,field,runs,46.0,190.0,20.0,N,,Asad Rauf,S Asnani,12,14,12,14.0,31,33.0
+548337,2012,Pune,2012-04-24,League,bat,wickets,8.0,147.0,20.0,N,,S Ravi,RJ Tucker,10,3,10,3.0,36,701.0
+548339,2012,Chandigarh,2012-04-25,League,bat,wickets,4.0,169.0,20.0,N,,Aleem Dar,BNJ Oxenford,11,9,11,9.0,27,68.0
+548341,2012,Pune,2012-04-26,League,bat,runs,18.0,178.0,20.0,N,,S Ravi,RJ Tucker,10,2,2,2.0,36,145.0
+548342,2012,Delhi,2012-04-27,League,field,runs,37.0,208.0,20.0,N,,Aleem Dar,BNJ Oxenford,3,9,9,3.0,12,701.0
+548343,2012,Chennai,2012-04-28,League,bat,runs,7.0,157.0,20.0,N,,BF Bowden,SK Tarapore,1,11,11,11.0,19,413.0
+548344,2012,Kolkata,2012-04-28,League,bat,runs,47.0,191.0,20.0,N,,Asad Rauf,BR Doctrove,7,14,7,7.0,11,208.0
+548345,2012,Delhi,2012-04-29,League,bat,runs,1.0,153.0,20.0,N,,S Ravi,RJ Tucker,3,12,3,3.0,12,701.0
+548346,2012,Mumbai,2012-04-29,League,field,wickets,5.0,101.0,20.0,N,,AK Chaudhary,BNJ Oxenford,9,2,9,9.0,39,196.0
+548347,2012,Chennai,2012-04-30,League,bat,wickets,5.0,140.0,20.0,N,,BF Bowden,C Shamshuddin,1,7,1,7.0,19,208.0
+548348,2012,Cuttack,2012-05-01,League,bat,runs,13.0,187.0,20.0,N,,Aleem Dar,AK Chaudhary,2,10,2,2.0,2,305.0
+548349,2012,Jaipur,2012-05-01,League,bat,wickets,6.0,142.0,20.0,N,,JD Cloete,SJA Taufel,12,3,12,3.0,31,465.0
+548350,2012,Bangalore,2012-05-02,League,field,wickets,4.0,159.0,20.0,N,,BF Bowden,C Shamshuddin,14,11,11,11.0,18,95.0
+548351,2012,Pune,2012-05-03,League,bat,runs,1.0,121.0,20.0,N,,Asad Rauf,S Asnani,10,9,9,9.0,36,604.0
+548352,2012,Chennai,2012-05-04,League,bat,runs,10.0,161.0,20.0,N,,HDPK Dharmasena,BNJ Oxenford,1,2,1,1.0,19,600.0
+548353,2012,Kolkata,2012-05-05,League,bat,runs,7.0,151.0,20.0,N,,BF Bowden,SK Tarapore,7,10,7,7.0,11,617.0
+548354,2012,Chandigarh,2012-05-05,League,bat,runs,43.0,178.0,20.0,N,,JD Cloete,SJA Taufel,11,12,12,12.0,27,620.0
+548355,2012,Mumbai,2012-05-06,League,field,wickets,2.0,174.0,20.0,N,,Asad Rauf,S Asnani,9,1,9,9.0,39,191.0
+548356,2012,Bangalore,2012-05-06,League,field,wickets,5.0,182.0,20.0,N,,HDPK Dharmasena,BNJ Oxenford,14,2,14,14.0,18,33.0
+548357,2012,Delhi,2012-05-07,League,bat,wickets,6.0,154.0,20.0,N,,JD Cloete,S Ravi,3,7,3,7.0,12,270.0
+548358,2012,Pune,2012-05-08,League,bat,wickets,7.0,126.0,20.0,N,,Asad Rauf,BR Doctrove,10,12,10,12.0,36,620.0
+548359,2012,Hyderabad,2012-05-08,League,field,runs,25.0,171.0,20.0,N,,HDPK Dharmasena,BNJ Oxenford,2,11,2,11.0,28,413.0
+548360,2012,Mumbai,2012-05-09,League,field,wickets,9.0,142.0,20.0,N,,BF Bowden,VA Kulkarni,9,14,14,14.0,39,135.0
+548329,2012,Hyderabad,2012-05-10,League,bat,wickets,9.0,188.0,20.0,N,,JD Cloete,SJA Taufel,2,3,2,3.0,28,161.0
+548361,2012,Jaipur,2012-05-10,League,field,wickets,4.0,127.0,20.0,N,,BNJ Oxenford,C Shamshuddin,12,1,1,1.0,31,122.0
+548362,2012,Pune,2012-05-11,League,field,runs,35.0,174.0,20.0,N,,BF Bowden,SK Tarapore,10,14,10,14.0,36,135.0
+548363,2012,Kolkata,2012-05-12,League,bat,runs,27.0,183.0,20.0,N,,S Ravi,SJA Taufel,7,9,9,9.0,11,524.0
+548364,2012,Chennai,2012-05-12,League,field,wickets,9.0,115.0,20.0,N,,S Das,BR Doctrove,1,3,1,1.0,19,122.0
+548365,2012,Jaipur,2012-05-13,League,bat,runs,45.0,171.0,20.0,N,,BF Bowden,SK Tarapore,12,10,12,12.0,31,3.0
+548366,2012,Chandigarh,2012-05-13,League,bat,wickets,4.0,191.0,20.0,N,,HDPK Dharmasena,BNJ Oxenford,11,2,2,11.0,27,171.0
+548367,2012,Bangalore,2012-05-14,League,field,wickets,5.0,172.0,20.0,N,,S Das,BR Doctrove,14,9,9,9.0,18,68.0
+548368,2012,Kolkata,2012-05-14,League,field,wickets,5.0,159.0,20.0,N,,JD Cloete,SJA Taufel,7,1,1,1.0,11,383.0
+548369,2012,Delhi,2012-05-15,League,bat,wickets,5.0,137.0,20.0,N,,HDPK Dharmasena,BNJ Oxenford,3,11,11,3.0,12,695.0
+548370,2012,Mumbai,2012-05-16,League,field,runs,32.0,141.0,20.0,N,,S Das,BR Doctrove,9,7,9,7.0,39,617.0
+548371,2012,Dharamsala,2012-05-17,League,field,wickets,6.0,121.0,20.0,N,,VA Kulkarni,SK Tarapore,11,1,11,11.0,14,35.0
+548372,2012,Delhi,2012-05-17,League,field,runs,21.0,216.0,20.0,N,,HDPK Dharmasena,C Shamshuddin,3,14,3,14.0,12,135.0
+548373,2012,Hyderabad,2012-05-18,League,bat,wickets,5.0,127.0,20.0,N,,S Ravi,SJA Taufel,2,12,12,2.0,28,196.0
+548374,2012,Dharamsala,2012-05-19,League,field,wickets,6.0,142.0,20.0,N,,BF Bowden,VA Kulkarni,11,3,3,3.0,14,695.0
+548375,2012,Pune,2012-05-19,League,bat,runs,34.0,137.0,20.0,N,,S Asnani,BR Doctrove,10,7,7,7.0,36,644.0
+548376,2012,Hyderabad,2012-05-20,League,field,runs,9.0,133.0,20.0,N,,S Ravi,SJA Taufel,2,14,14,2.0,28,196.0
+548377,2012,Jaipur,2012-05-20,League,bat,wickets,10.0,163.0,20.0,N,,HDPK Dharmasena,C Shamshuddin,12,9,12,9.0,31,191.0
+548378,2012,Pune,2012-05-22,Qualifier 1,bat,runs,18.0,163.0,20.0,N,,BR Doctrove,SJA Taufel,3,7,7,7.0,36,731.0
+548379,2012,Bangalore,2012-05-23,Elimination Final,field,runs,38.0,188.0,20.0,N,,BF Bowden,HDPK Dharmasena,1,9,9,1.0,18,408.0
+548380,2012,Chennai,2012-05-25,Qualifier 2,field,runs,86.0,223.0,20.0,N,,BR Doctrove,SJA Taufel,3,1,3,1.0,19,370.0
+548381,2012,Chennai,2012-05-27,Final,bat,wickets,5.0,191.0,20.0,N,,BF Bowden,SJA Taufel,7,1,1,7.0,19,407.0
+597998,2013,Kolkata,2013-04-03,League,field,wickets,6.0,129.0,20.0,N,,S Ravi,SJA Taufel,7,3,7,7.0,11,617.0
+597999,2013,Bangalore,2013-04-04,League,field,runs,2.0,157.0,20.0,N,,VA Kulkarni,C Shamshuddin,14,9,9,14.0,18,135.0
+598000,2013,Hyderabad,2013-04-05,League,field,runs,22.0,127.0,20.0,N,,S Ravi,SJA Taufel,15,10,10,15.0,28,11.0
+598001,2013,Delhi,2013-04-06,League,bat,runs,5.0,166.0,20.0,N,,S Das,C Shamshuddin,3,12,12,12.0,12,499.0
+598002,2013,Chennai,2013-04-06,League,bat,runs,9.0,149.0,20.0,N,,M Erasmus,VA Kulkarni,1,9,9,9.0,19,301.0
+598003,2013,Pune,2013-04-07,League,bat,wickets,8.0,100.0,20.0,N,,S Asnani,SJA Taufel,10,11,10,11.0,36,371.0
+598004,2013,Hyderabad,2013-04-07,League,bat,tie,,131.0,20.0,Y,,AK Chaudhary,S Ravi,15,14,14,15.0,28,214.0
+598005,2013,Jaipur,2013-04-08,League,field,runs,19.0,145.0,20.0,N,,Aleem Dar,S Das,12,7,7,12.0,31,602.0
+598006,2013,Mumbai,2013-04-09,League,bat,runs,44.0,210.0,20.0,N,,M Erasmus,VA Kulkarni,9,3,9,9.0,39,306.0
+598048,2013,Bangalore,2013-04-09,League,bat,wickets,7.0,162.0,20.0,N,,S Ravi,SJA Taufel,14,15,15,14.0,18,699.0
+598007,2013,Chandigarh,2013-04-10,League,field,wickets,10.0,139.0,20.0,N,,Aleem Dar,C Shamshuddin,11,1,1,1.0,27,383.0
+598008,2013,Bangalore,2013-04-11,League,field,wickets,8.0,155.0,20.0,N,,Asad Rauf,AK Chaudhary,14,7,14,14.0,18,135.0
+598009,2013,Pune,2013-04-11,League,bat,wickets,7.0,146.0,20.0,N,,M Erasmus,K Srinath,10,12,12,10.0,36,46.0
+598010,2013,Delhi,2013-04-12,League,bat,wickets,3.0,115.0,20.0,N,,Aleem Dar,Subroto Das,3,15,3,15.0,12,11.0
+598011,2013,Mumbai,2013-04-13,League,bat,runs,41.0,184.0,20.0,N,,S Ravi,SJA Taufel,9,10,9,9.0,39,524.0
+598012,2013,Chennai,2013-04-13,League,field,wickets,4.0,166.0,20.0,N,,Asad Rauf,AK Chaudhary,1,14,1,1.0,19,516.0
+598013,2013,Kolkata,2013-04-14,League,bat,runs,48.0,181.0,20.0,N,,M Erasmus,VA Kulkarni,7,15,7,7.0,11,208.0
+598014,2013,Jaipur,2013-04-14,League,field,wickets,6.0,125.0,20.0,N,,Aleem Dar,C Shamshuddin,12,11,12,12.0,31,282.0
+598015,2013,Chennai,2013-04-15,League,bat,runs,24.0,160.0,20.0,N,,Asad Rauf,AK Chaudhary,1,10,10,10.0,19,618.0
+598016,2013,Chandigarh,2013-04-16,League,field,runs,4.0,158.0,20.0,N,,CK Nandan,SJA Taufel,11,7,7,11.0,27,409.0
+598017,2013,Bangalore,2013-04-16,League,field,tie,,153.0,20.0,Y,,M Erasmus,VA Kulkarni,14,3,14,14.0,18,699.0
+598018,2013,Pune,2013-04-17,League,field,runs,11.0,120.0,20.0,N,,Asad Rauf,AK Chaudhary,10,15,10,15.0,21,11.0
+598019,2013,Jaipur,2013-04-17,League,bat,runs,87.0,180.0,20.0,N,,Aleem Dar,C Shamshuddin,12,9,12,12.0,31,53.0
+598020,2013,Delhi,2013-04-18,League,bat,runs,86.0,170.0,20.0,N,,M Erasmus,VA Kulkarni,3,1,1,1.0,12,383.0
+598021,2013,Hyderabad,2013-04-19,League,bat,wickets,5.0,124.0,20.0,N,,HDPK Dharmasena,CK Nandan,15,11,11,15.0,28,214.0
+598022,2013,Kolkata,2013-04-20,League,bat,wickets,4.0,120.0,20.0,N,,Asad Rauf,AK Chaudhary,7,1,7,1.0,11,516.0
+598023,2013,Bangalore,2013-04-20,League,field,wickets,7.0,118.0,20.0,N,,Aleem Dar,C Shamshuddin,14,12,14,14.0,18,514.0
+598024,2013,Delhi,2013-04-21,League,bat,wickets,9.0,162.0,20.0,N,,HDPK Dharmasena,S Ravi,3,9,9,3.0,12,701.0
+598025,2013,Chandigarh,2013-04-21,League,field,wickets,7.0,186.0,20.0,N,,M Erasmus,K Srinath,11,10,11,11.0,27,160.0
+598026,2013,Chennai,2013-04-22,League,bat,wickets,5.0,186.0,20.0,N,,S Asnani,AK Chaudhary,1,12,12,1.0,19,383.0
+598027,2013,Bangalore,2013-04-23,League,field,runs,130.0,264.0,20.0,N,,Aleem Dar,C Shamshuddin,14,10,10,14.0,18,135.0
+598059,2013,Delhi,2013-04-23,League,field,wickets,5.0,121.0,20.0,N,,VA Kulkarni,K Srinath,3,11,11,11.0,12,236.0
+598029,2013,Kolkata,2013-04-24,League,bat,wickets,5.0,160.0,20.0,N,,HDPK Dharmasena,S Ravi,7,9,7,9.0,11,191.0
+598030,2013,Chennai,2013-04-25,League,bat,wickets,5.0,160.0,20.0,N,,Aleem Dar,S Das,1,15,15,1.0,19,408.0
+598031,2013,Kolkata,2013-04-26,League,bat,wickets,6.0,150.0,20.0,N,,CK Nandan,S Ravi,7,11,11,7.0,11,270.0
+598032,2013,Jaipur,2013-04-27,League,bat,wickets,8.0,145.0,20.0,N,,VA Kulkarni,K Srinath,12,15,15,12.0,31,282.0
+598033,2013,Mumbai,2013-04-27,League,bat,runs,58.0,195.0,20.0,N,,Asad Rauf,S Asnani,9,14,9,9.0,39,191.0
+598034,2013,Chennai,2013-04-28,League,field,runs,14.0,201.0,20.0,N,,Aleem Dar,SJA Taufel,1,7,7,1.0,19,383.0
+598035,2013,Raipur,2013-04-28,League,field,runs,15.0,165.0,20.0,N,,CK Nandan,S Ravi,3,10,10,3.0,32,161.0
+598036,2013,Jaipur,2013-04-29,League,field,wickets,4.0,172.0,20.0,N,,M Erasmus,K Srinath,12,14,12,12.0,31,632.0
+598037,2013,Mumbai,2013-04-29,League,bat,runs,4.0,175.0,20.0,N,,Asad Rauf,AK Chaudhary,9,11,9,9.0,39,524.0
+598038,2013,Pune,2013-04-30,League,bat,runs,37.0,165.0,20.0,N,,S Das,SJA Taufel,10,1,1,1.0,36,408.0
+598039,2013,Hyderabad,2013-05-01,League,bat,wickets,7.0,130.0,20.0,N,,Asad Rauf,S Asnani,15,9,9,15.0,28,241.0
+598040,2013,Raipur,2013-05-01,League,bat,wickets,7.0,137.0,20.0,N,,HDPK Dharmasena,CK Nandan,3,7,7,3.0,32,161.0
+598041,2013,Chennai,2013-05-02,League,bat,runs,15.0,187.0,20.0,N,,M Erasmus,VA Kulkarni,1,11,1,1.0,19,600.0
+598042,2013,Pune,2013-05-02,League,bat,runs,17.0,188.0,20.0,N,,Aleem Dar,C Shamshuddin,10,14,14,14.0,36,33.0
+598043,2013,Kolkata,2013-05-03,League,bat,wickets,8.0,133.0,20.0,N,,HDPK Dharmasena,CK Nandan,7,12,12,7.0,11,731.0
+598044,2013,Hyderabad,2013-05-04,League,bat,wickets,6.0,81.0,20.0,N,,Asad Rauf,S Asnani,15,3,3,15.0,28,178.0
+598046,2013,Mumbai,2013-05-05,League,bat,runs,60.0,140.0,20.0,N,,HDPK Dharmasena,CK Nandan,9,1,9,9.0,39,386.0
+598047,2013,Jaipur,2013-05-05,League,bat,wickets,5.0,179.0,20.0,N,,C Shamshuddin,RJ Tucker,12,10,10,12.0,31,53.0
+598064,2013,Chandigarh,2013-05-06,League,field,wickets,6.0,191.0,20.0,N,,VA Kulkarni,NJ Llong,11,14,11,11.0,27,160.0
+598049,2013,Jaipur,2013-05-07,League,bat,wickets,9.0,155.0,20.0,N,,Aleem Dar,RJ Tucker,12,3,3,12.0,31,53.0
+598050,2013,Mumbai,2013-05-07,League,bat,runs,65.0,171.0,20.0,N,,HDPK Dharmasena,S Ravi,9,7,9,9.0,39,619.0
+598051,2013,Hyderabad,2013-05-08,League,field,runs,77.0,224.0,20.0,N,,S Das,NJ Llong,15,1,15,1.0,28,600.0
+598052,2013,Chandigarh,2013-05-09,League,field,wickets,8.0,146.0,20.0,N,,HDPK Dharmasena,S Ravi,11,12,12,12.0,27,311.0
+598053,2013,Pune,2013-05-09,League,bat,runs,46.0,153.0,20.0,N,,Asad Rauf,S Asnani,10,7,7,7.0,36,208.0
+598054,2013,Delhi,2013-05-10,League,field,runs,4.0,184.0,20.0,N,,NJ Llong,K Srinath,3,14,3,14.0,12,264.0
+598055,2013,Pune,2013-05-11,League,bat,wickets,5.0,113.0,20.0,N,,Asad Rauf,AK Chaudhary,10,9,10,9.0,36,386.0
+598056,2013,Chandigarh,2013-05-11,League,field,runs,30.0,151.0,20.0,N,,S Das,RJ Tucker,11,15,11,15.0,27,472.0
+598057,2013,Ranchi,2013-05-12,League,field,wickets,5.0,116.0,20.0,N,,NJ Llong,K Srinath,7,14,7,7.0,16,270.0
+598058,2013,Jaipur,2013-05-12,League,field,wickets,5.0,142.0,20.0,N,,HDPK Dharmasena,CK Nandan,12,1,12,12.0,31,620.0
+598060,2013,Mumbai,2013-05-13,League,bat,wickets,7.0,179.0,20.0,N,,AK Chaudhary,SJA Taufel,9,15,15,9.0,39,301.0
+598045,2013,Bangalore,2013-05-14,League,field,wickets,7.0,175.0,20.0,N,,HDPK Dharmasena,S Ravi,14,11,11,11.0,18,35.0
+598062,2013,Chennai,2013-05-14,League,bat,runs,33.0,169.0,20.0,N,,C Shamshuddin,RJ Tucker,1,3,1,1.0,19,408.0
+598061,2013,Ranchi,2013-05-15,League,field,runs,7.0,171.0,20.0,N,,NJ Llong,K Srinath,7,10,7,10.0,16,396.0
+598063,2013,Mumbai,2013-05-15,League,field,runs,14.0,167.0,20.0,N,,Asad Rauf,S Asnani,9,12,12,9.0,39,59.0
+598028,2013,Dharamsala,2013-05-16,League,field,runs,7.0,172.0,20.0,N,,HDPK Dharmasena,S Ravi,11,3,3,11.0,14,160.0
+598065,2013,Hyderabad,2013-05-17,League,bat,runs,23.0,137.0,20.0,N,,Asad Rauf,AK Chaudhary,15,12,15,15.0,28,11.0
+598066,2013,Dharamsala,2013-05-18,League,field,runs,50.0,184.0,20.0,N,,HDPK Dharmasena,CK Nandan,11,9,9,11.0,14,95.0
+598068,2013,Bangalore,2013-05-18,League,field,runs,24.0,107.0,8.0,N,,C Shamshuddin,RJ Tucker,14,1,1,14.0,18,699.0
+598067,2013,Pune,2013-05-19,League,bat,runs,38.0,173.0,20.0,N,,NJ Llong,SJA Taufel,10,3,10,10.0,36,346.0
+598069,2013,Hyderabad,2013-05-19,League,bat,wickets,5.0,131.0,20.0,N,,Asad Rauf,S Asnani,15,7,7,15.0,28,472.0
+598070,2013,Delhi,2013-05-21,Qualifier 1,bat,runs,48.0,193.0,20.0,N,,NJ Llong,RJ Tucker,1,9,1,1.0,12,383.0
+598071,2013,Delhi,2013-05-22,Eliminator,bat,wickets,4.0,133.0,20.0,N,,S Ravi,RJ Tucker,12,15,15,12.0,12,117.0
+598072,2013,Kolkata,2013-05-24,Qualifier 2,bat,wickets,4.0,166.0,20.0,N,,C Shamshuddin,SJA Taufel,9,12,12,9.0,11,235.0
+598073,2013,Kolkata,2013-05-26,Final,bat,runs,23.0,149.0,20.0,N,,HDPK Dharmasena,SJA Taufel,1,9,9,9.0,11,301.0
+729279,2014,Abu Dhabi,2014-04-16,League,bat,runs,41.0,164.0,20.0,N,,M Erasmus,RK Illingworth,9,7,7,7.0,34,270.0
+729281,2014,,2014-04-17,League,field,wickets,8.0,146.0,20.0,N,,Aleem Dar,S Ravi,3,14,14,14.0,33,732.0
+729283,2014,Abu Dhabi,2014-04-18,League,bat,wickets,6.0,206.0,20.0,N,,RK Illingworth,C Shamshuddin,1,11,1,11.0,34,217.0
+729285,2014,Abu Dhabi,2014-04-18,League,field,wickets,4.0,134.0,20.0,N,,BF Bowden,RK Illingworth,15,12,12,12.0,34,53.0
+729287,2014,,2014-04-19,League,field,wickets,7.0,116.0,20.0,N,,Aleem Dar,AK Chaudhary,14,9,14,14.0,10,472.0
+729289,2014,,2014-04-19,League,bat,wickets,4.0,167.0,20.0,N,,Aleem Dar,VA Kulkarni,7,3,7,3.0,10,281.0
+729291,2014,,2014-04-20,League,field,wickets,7.0,192.0,20.0,N,,BF Bowden,M Erasmus,12,11,11,11.0,33,217.0
+729293,2014,Abu Dhabi,2014-04-21,League,bat,runs,93.0,178.0,20.0,N,,RK Illingworth,C Shamshuddin,1,3,1,1.0,34,600.0
+729295,2014,,2014-04-22,League,field,runs,72.0,194.0,20.0,N,,M Erasmus,S Ravi,11,15,15,11.0,33,217.0
+729297,2014,,2014-04-23,League,field,runs,7.0,141.0,20.0,N,,HDPK Dharmasena,RK Illingworth,12,1,12,1.0,10,516.0
+729299,2014,,2014-04-24,League,field,runs,2.0,151.0,20.0,N,,Aleem Dar,VA Kulkarni,14,7,14,7.0,33,133.0
+729301,2014,,2014-04-25,League,bat,runs,4.0,185.0,20.0,N,,M Erasmus,S Ravi,15,3,15,15.0,10,46.0
+729303,2014,,2014-04-25,League,bat,wickets,7.0,142.0,20.0,N,,BF Bowden,M Erasmus,1,9,9,1.0,10,401.0
+729305,2014,Abu Dhabi,2014-04-26,League,field,wickets,6.0,71.0,20.0,N,,HDPK Dharmasena,C Shamshuddin,12,14,12,12.0,34,489.0
+729307,2014,Abu Dhabi,2014-04-26,League,field,runs,23.0,133.0,20.0,N,,HDPK Dharmasena,RK Illingworth,7,11,7,11.0,34,639.0
+729309,2014,,2014-04-27,League,bat,wickets,6.0,126.0,20.0,N,,Aleem Dar,VA Kulkarni,3,9,9,3.0,33,370.0
+729311,2014,,2014-04-27,League,bat,wickets,5.0,146.0,20.0,N,,AK Chaudhary,VA Kulkarni,15,1,15,1.0,33,191.0
+729313,2014,,2014-04-28,League,field,wickets,5.0,125.0,20.0,N,,BF Bowden,S Ravi,11,14,11,11.0,10,639.0
+729315,2014,Abu Dhabi,2014-04-29,League,bat,tie,,153.0,20.0,Y,,Aleem Dar,AK Chaudhary,7,12,12,12.0,34,282.0
+729317,2014,,2014-04-30,League,field,runs,15.0,173.0,20.0,N,,HDPK Dharmasena,M Erasmus,9,15,9,15.0,10,102.0
+733971,2014,Ranchi,2014-05-02,League,bat,runs,34.0,149.0,17.0,N,,AK Chaudhary,NJ Llong,1,7,1,1.0,16,516.0
+733973,2014,Mumbai,2014-05-03,League,bat,wickets,5.0,169.0,20.0,N,,BNJ Oxenford,C Shamshuddin,9,11,11,9.0,39,137.0
+733975,2014,Delhi,2014-05-03,League,field,wickets,7.0,153.0,20.0,N,,SS Hazare,S Ravi,3,12,12,12.0,12,312.0
+733977,2014,Bangalore,2014-05-04,League,field,wickets,4.0,156.0,20.0,N,,HDPK Dharmasena,VA Kulkarni,14,15,14,14.0,18,33.0
+733979,2014,Ahmedabad,2014-05-05,League,field,runs,10.0,171.0,20.0,N,,NJ Llong,CK Nandan,12,7,7,12.0,29,489.0
+733981,2014,Delhi,2014-05-05,League,field,wickets,8.0,179.0,20.0,N,,RM Deshpande,BNJ Oxenford,3,1,1,1.0,12,191.0
+733983,2014,Mumbai,2014-05-06,League,field,runs,19.0,188.0,20.0,N,,S Ravi,K Srinath,9,14,14,9.0,39,524.0
+733985,2014,Delhi,2014-05-07,League,bat,wickets,8.0,161.0,20.0,N,,BNJ Oxenford,C Shamshuddin,3,7,3,7.0,12,208.0
+733987,2014,Cuttack,2014-05-07,League,field,runs,44.0,232.0,20.0,N,,HDPK Dharmasena,PG Pathak,11,1,1,11.0,2,217.0
+733989,2014,Ahmedabad,2014-05-08,League,field,runs,32.0,135.0,20.0,N,,AK Chaudhary,NJ Llong,12,15,12,15.0,29,102.0
+733991,2014,Bangalore,2014-05-09,League,field,runs,32.0,199.0,20.0,N,,S Ravi,K Srinath,14,11,14,11.0,18,639.0
+733993,2014,Delhi,2014-05-10,League,field,wickets,8.0,43.0,5.0,N,D/L,RM Deshpande,BNJ Oxenford,3,15,15,15.0,12,196.0
+733995,2014,Mumbai,2014-05-10,League,field,wickets,4.0,158.0,20.0,N,,HDPK Dharmasena,VA Kulkarni,9,1,1,1.0,39,191.0
+733997,2014,Cuttack,2014-05-11,League,field,wickets,9.0,150.0,20.0,N,,NJ Llong,CK Nandan,11,7,7,7.0,2,208.0
+733999,2014,Bangalore,2014-05-11,League,bat,wickets,5.0,191.0,20.0,N,,S Ravi,RJ Tucker,14,12,14,12.0,18,282.0
+734001,2014,Hyderabad,2014-05-12,League,bat,wickets,7.0,158.0,20.0,N,,HDPK Dharmasena,VA Kulkarni,15,9,15,9.0,28,68.0
+734003,2014,Ranchi,2014-05-13,League,bat,wickets,5.0,149.0,20.0,N,,BNJ Oxenford,C Shamshuddin,1,12,12,1.0,16,516.0
+734005,2014,Bangalore,2014-05-13,League,field,runs,16.0,187.0,20.0,N,,K Srinath,RJ Tucker,14,3,3,14.0,18,740.0
+734007,2014,Hyderabad,2014-05-14,League,field,wickets,6.0,206.0,20.0,N,,VA Kulkarni,PG Pathak,15,11,11,11.0,28,721.0
+734009,2014,Cuttack,2014-05-14,League,field,wickets,6.0,142.0,20.0,N,,AK Chaudhary,NJ Llong,7,9,7,7.0,2,550.0
+734011,2014,Ahmedabad,2014-05-15,League,field,runs,62.0,202.0,20.0,N,,S Ravi,RJ Tucker,12,3,3,12.0,29,53.0
+734013,2014,Ranchi,2014-05-18,League,bat,wickets,5.0,139.0,20.0,N,,BNJ Oxenford,C Shamshuddin,1,14,1,14.0,16,33.0
+734015,2014,Hyderabad,2014-05-18,League,bat,wickets,7.0,143.0,20.0,N,,NJ Llong,CK Nandan,15,7,15,7.0,28,695.0
+734017,2014,Ahmedabad,2014-05-19,League,bat,runs,25.0,179.0,20.0,N,,S Ravi,RJ Tucker,12,9,9,9.0,29,383.0
+734019,2014,Delhi,2014-05-19,League,field,wickets,4.0,165.0,20.0,N,,HDPK Dharmasena,PG Pathak,3,11,11,11.0,12,61.0
+734021,2014,Hyderabad,2014-05-20,League,bat,wickets,7.0,161.0,20.0,N,,AK Chaudhary,NJ Llong,15,14,14,15.0,28,161.0
+734023,2014,Kolkata,2014-05-20,League,field,wickets,8.0,155.0,20.0,N,,RM Deshpande,C Shamshuddin,7,1,7,7.0,11,550.0
+734025,2014,Chandigarh,2014-05-21,League,field,wickets,7.0,157.0,20.0,N,,HDPK Dharmasena,VA Kulkarni,11,9,9,9.0,27,347.0
+734027,2014,Kolkata,2014-05-22,League,field,runs,30.0,196.0,20.0,N,,AK Chaudhary,CK Nandan,7,14,14,7.0,11,550.0
+734029,2014,Ranchi,2014-05-22,League,field,wickets,6.0,186.0,20.0,N,,BNJ Oxenford,C Shamshuddin,1,15,15,15.0,16,161.0
+734031,2014,Mumbai,2014-05-23,League,field,runs,15.0,174.0,20.0,N,,S Ravi,RJ Tucker,9,3,3,9.0,39,383.0
+734033,2014,Chandigarh,2014-05-23,League,field,runs,16.0,180.0,20.0,N,,HDPK Dharmasena,PG Pathak,11,12,12,11.0,27,596.0
+734035,2014,Bangalore,2014-05-24,League,field,wickets,8.0,155.0,20.0,N,,AK Chaudhary,NJ Llong,14,1,1,1.0,18,408.0
+734037,2014,Kolkata,2014-05-24,League,field,wickets,4.0,161.0,20.0,N,,RM Deshpande,BNJ Oxenford,7,15,7,7.0,11,731.0
+734039,2014,Chandigarh,2014-05-25,League,field,wickets,7.0,116.0,20.0,N,,HDPK Dharmasena,VA Kulkarni,11,3,11,11.0,27,371.0
+734041,2014,Mumbai,2014-05-25,League,field,wickets,5.0,190.0,20.0,N,,K Srinath,RJ Tucker,9,12,9,9.0,39,137.0
+734043,2014,Kolkata,2014-05-27,Qualifier 1,field,runs,28.0,164.0,20.0,N,,NJ Llong,S Ravi,11,7,11,7.0,11,695.0
+734045,2014,Mumbai,2014-05-28,Eliminator,field,wickets,7.0,174.0,20.0,N,,VA Kulkarni,BNJ Oxenford,1,9,1,1.0,5,600.0
+734047,2014,Mumbai,2014-05-30,Qualifier 2,field,runs,24.0,227.0,20.0,N,,HDPK Dharmasena,RJ Tucker,1,11,1,11.0,39,701.0
+734049,2014,Bangalore,2014-06-01,Final,field,wickets,3.0,200.0,20.0,N,,HDPK Dharmasena,BNJ Oxenford,7,11,7,7.0,18,396.0
+829705,2015,Kolkata,2015-04-08,League,field,wickets,7.0,169.0,20.0,N,,S Ravi,C Shamshuddin,7,9,7,7.0,11,361.0
+829707,2015,Chennai,2015-04-09,League,field,runs,1.0,151.0,20.0,N,,RK Illingworth,VA Kulkarni,1,3,3,1.0,19,14.0
+829709,2015,Pune,2015-04-10,League,field,runs,26.0,163.0,20.0,N,,SD Fry,CB Gaffaney,11,12,11,12.0,21,282.0
+829711,2015,Chennai,2015-04-11,League,bat,runs,45.0,210.0,20.0,N,,RK Illingworth,VA Kulkarni,1,15,1,1.0,19,111.0
+829713,2015,Kolkata,2015-04-11,League,field,wickets,3.0,178.0,20.0,N,,S Ravi,C Shamshuddin,7,14,14,14.0,11,135.0
+829715,2015,Delhi,2015-04-12,League,field,wickets,3.0,185.0,20.0,N,,SD Fry,CB Gaffaney,3,12,12,12.0,12,170.0
+829717,2015,Mumbai,2015-04-12,League,field,runs,18.0,178.0,20.0,N,,AK Chaudhary,K Srinivasan,9,11,9,11.0,39,216.0
+829719,2015,Bangalore,2015-04-13,League,field,wickets,8.0,167.0,20.0,N,,RM Deshpande,RK Illingworth,14,15,15,15.0,18,161.0
+829721,2015,Ahmedabad,2015-04-14,League,bat,wickets,7.0,165.0,20.0,N,,AK Chaudhary,SD Fry,12,9,9,12.0,29,618.0
+829725,2015,Pune,2015-04-15,League,bat,wickets,5.0,166.0,20.0,N,,CB Gaffaney,K Srinath,11,3,11,3.0,21,373.0
+829727,2015,Visakhapatnam,2015-04-16,League,field,wickets,6.0,128.0,20.0,N,,PG Pathak,S Ravi,15,12,12,12.0,9,53.0
+829729,2015,Mumbai,2015-04-17,League,bat,wickets,6.0,184.0,20.0,N,,AK Chaudhary,M Erasmus,9,1,9,1.0,39,14.0
+829731,2015,Visakhapatnam,2015-04-18,League,bat,runs,4.0,168.0,20.0,N,,PG Pathak,S Ravi,15,3,3,3.0,9,281.0
+829733,2015,Pune,2015-04-18,League,field,wickets,4.0,156.0,20.0,N,,SD Fry,CK Nandan,11,7,7,7.0,21,42.0
+829735,2015,Ahmedabad,2015-04-19,League,bat,wickets,8.0,157.0,20.0,N,,AK Chaudhary,M Erasmus,12,1,1,12.0,29,53.0
+829737,2015,Bangalore,2015-04-19,League,field,runs,18.0,210.0,20.0,N,,RK Illingworth,VA Kulkarni,14,9,14,9.0,18,235.0
+829739,2015,Delhi,2015-04-20,League,field,wickets,6.0,147.0,20.0,N,,SD Fry,CB Gaffaney,3,7,7,7.0,12,695.0
+829741,2015,Ahmedabad,2015-04-21,League,field,tie,,192.0,20.0,Y,,M Erasmus,S Ravi,12,11,11,11.0,29,596.0
+829743,2015,Visakhapatnam,2015-04-22,League,field,runs,16.0,118.0,12.0,N,D/L,RK Illingworth,VA Kulkarni,15,7,7,15.0,9,161.0
+829745,2015,Bangalore,2015-04-22,League,field,runs,27.0,182.0,20.0,N,,JD Cloete,C Shamshuddin,14,1,14,1.0,18,600.0
+829747,2015,Delhi,2015-04-23,League,field,runs,37.0,191.0,20.0,N,,SD Fry,CK Nandan,3,9,9,3.0,12,623.0
+829749,2015,Ahmedabad,2015-04-24,League,field,wickets,9.0,131.0,20.0,N,,M Erasmus,S Ravi,12,14,14,14.0,29,375.0
+829751,2015,Mumbai,2015-04-25,League,bat,runs,20.0,158.0,20.0,N,,HDPK Dharmasena,CB Gaffaney,9,15,9,9.0,39,604.0
+829753,2015,Chennai,2015-04-25,League,bat,runs,97.0,193.0,20.0,N,,JD Cloete,C Shamshuddin,1,11,1,1.0,19,111.0
+829757,2015,Delhi,2015-04-26,League,field,wickets,10.0,96.0,20.0,N,,M Erasmus,S Ravi,3,14,14,14.0,12,706.0
+829759,2015,Chandigarh,2015-04-27,League,field,runs,20.0,151.0,20.0,N,,HDPK Dharmasena,CB Gaffaney,11,15,11,15.0,27,673.0
+829765,2015,Chennai,2015-04-28,League,field,runs,2.0,135.0,20.0,N,,RM Deshpande,VA Kulkarni,1,7,7,1.0,19,168.0
+829763,2015,Bangalore,2015-04-29,League,field,no result,,,,N,,JD Cloete,PG Pathak,14,12,12,,18,
+829723,2015,Kolkata,2015-04-30,League,field,wickets,7.0,166.0,20.0,N,,AK Chaudhary,M Erasmus,7,1,7,7.0,11,42.0
+829767,2015,Delhi,2015-05-01,League,field,wickets,9.0,119.0,20.0,N,,RK Illingworth,S Ravi,3,11,3,3.0,12,446.0
+829769,2015,Mumbai,2015-05-01,League,field,runs,8.0,188.0,20.0,N,,HDPK Dharmasena,CK Nandan,9,12,12,9.0,39,68.0
+829771,2015,Bangalore,2015-05-02,League,field,wickets,7.0,112.0,10.0,N,,JD Cloete,PG Pathak,14,7,14,14.0,18,413.0
+829773,2015,Hyderabad,2015-05-02,League,field,runs,22.0,193.0,20.0,N,,AK Chaudhary,K Srinivasan,15,1,1,15.0,28,161.0
+829775,2015,Chandigarh,2015-05-03,League,bat,runs,23.0,173.0,20.0,N,,RK Illingworth,VA Kulkarni,11,9,9,9.0,27,347.0
+829777,2015,Mumbai,2015-05-03,League,field,runs,14.0,190.0,20.0,N,,HDPK Dharmasena,CB Gaffaney,12,3,3,12.0,5,53.0
+829779,2015,Chennai,2015-05-04,League,bat,runs,24.0,149.0,20.0,N,,C Shamshuddin,K Srinath,1,14,1,1.0,19,600.0
+829781,2015,Kolkata,2015-05-04,League,field,runs,35.0,168.0,20.0,N,,AK Chaudhary,M Erasmus,7,15,15,7.0,11,695.0
+829783,2015,Mumbai,2015-05-05,League,bat,wickets,5.0,153.0,20.0,N,,HDPK Dharmasena,CB Gaffaney,9,3,3,9.0,39,235.0
+829785,2015,Bangalore,2015-05-06,League,field,runs,138.0,227.0,20.0,N,,RK Illingworth,VA Kulkarni,14,11,11,14.0,18,135.0
+829761,2015,Kolkata,2015-05-07,League,bat,runs,13.0,172.0,20.0,N,,AK Chaudhary,M Erasmus,7,3,7,7.0,11,484.0
+829787,2015,Mumbai,2015-05-07,League,field,runs,7.0,202.0,20.0,N,,JD Cloete,C Shamshuddin,12,15,12,15.0,5,199.0
+829789,2015,Chennai,2015-05-08,League,bat,wickets,6.0,159.0,20.0,N,,CB Gaffaney,CK Nandan,1,9,1,9.0,19,231.0
+829791,2015,Kolkata,2015-05-09,League,bat,wickets,1.0,184.0,20.0,N,,AK Chaudhary,HDPK Dharmasena,7,11,11,7.0,11,42.0
+829793,2015,Raipur,2015-05-09,League,bat,runs,6.0,164.0,20.0,N,,VA Kulkarni,S Ravi,3,15,15,15.0,32,378.0
+829795,2015,Mumbai,2015-05-10,League,bat,runs,39.0,236.0,20.0,N,,JD Cloete,C Shamshuddin,9,14,14,14.0,39,33.0
+829797,2015,Chennai,2015-05-10,League,bat,runs,12.0,158.0,20.0,N,,M Erasmus,CK Nandan,1,12,1,1.0,19,516.0
+829799,2015,Hyderabad,2015-05-11,League,bat,runs,5.0,186.0,20.0,N,,AK Chaudhary,HDPK Dharmasena,15,11,15,15.0,28,161.0
+829801,2015,Raipur,2015-05-12,League,bat,wickets,6.0,120.0,20.0,N,,RK Illingworth,VA Kulkarni,3,1,1,3.0,32,741.0
+829803,2015,Chandigarh,2015-05-13,League,field,runs,22.0,107.0,10.0,N,,JD Cloete,C Shamshuddin,11,14,14,11.0,27,61.0
+829805,2015,Mumbai,2015-05-14,League,field,runs,5.0,172.0,20.0,N,,RK Illingworth,VA Kulkarni,9,7,7,9.0,39,231.0
+829807,2015,Hyderabad,2015-05-15,League,bat,wickets,6.0,81.0,6.0,N,D/L,AK Chaudhary,HDPK Dharmasena,15,14,15,14.0,28,699.0
+829809,2015,Chandigarh,2015-05-16,League,bat,wickets,7.0,131.0,20.0,N,,CK Nandan,C Shamshuddin,11,1,11,1.0,27,465.0
+829811,2015,Mumbai,2015-05-16,League,bat,runs,9.0,200.0,20.0,N,,RM Deshpande,RK Illingworth,12,7,12,12.0,5,620.0
+829813,2015,Bangalore,2015-05-17,League,field,no result,,188.0,20.0,N,,HDPK Dharmasena,K Srinivasan,14,3,14,,18,
+829815,2015,Hyderabad,2015-05-17,League,bat,wickets,9.0,114.0,20.0,N,,CB Gaffaney,K Srinath,15,9,15,9.0,28,392.0
+829817,2015,Mumbai,2015-05-19,Qualifier 1,bat,runs,25.0,188.0,20.0,N,,HDPK Dharmasena,RK Illingworth,1,9,9,9.0,39,301.0
+829819,2015,Pune,2015-05-20,Eliminator,bat,runs,71.0,181.0,20.0,N,,AK Chaudhary,C Shamshuddin,14,12,14,14.0,21,33.0
+829821,2015,Ranchi,2015-05-22,Qualifier 2,field,wickets,3.0,140.0,20.0,N,,AK Chaudhary,CB Gaffaney,1,14,1,1.0,16,14.0
+829823,2015,Kolkata,2015-05-24,Final,field,runs,41.0,203.0,20.0,N,,HDPK Dharmasena,RK Illingworth,9,1,1,9.0,11,524.0
+980901,2016,Mumbai,2016-04-09,League,bat,wickets,9.0,122.0,20.0,N,,HDPK Dharmasena,CK Nandan,9,13,9,13.0,39,53.0
+980903,2016,Kolkata,2016-04-10,League,field,wickets,9.0,99.0,20.0,N,,S Ravi,C Shamshuddin,7,3,7,7.0,11,42.0
+980905,2016,Chandigarh,2016-04-11,League,field,wickets,5.0,162.0,20.0,N,,AK Chaudhary,VA Kulkarni,11,4,4,4.0,27,46.0
+980907,2016,Bangalore,2016-04-12,League,field,runs,45.0,228.0,20.0,N,,HDPK Dharmasena,VK Sharma,14,15,15,14.0,18,33.0
+980909,2016,Kolkata,2016-04-13,League,field,wickets,6.0,188.0,20.0,N,,Nitin Menon,S Ravi,7,9,9,9.0,11,524.0
+980911,2016,Rajkot,2016-04-14,League,bat,wickets,7.0,164.0,20.0,N,,VA Kulkarni,CK Nandan,4,13,13,4.0,30,46.0
+980913,2016,Delhi,2016-04-15,League,field,wickets,8.0,112.0,20.0,N,,S Ravi,C Shamshuddin,3,11,3,3.0,12,11.0
+980915,2016,Hyderabad,2016-04-16,League,bat,wickets,8.0,143.0,20.0,N,,AK Chaudhary,CK Nandan,15,7,15,7.0,28,208.0
+980917,2016,Mumbai,2016-04-16,League,field,wickets,3.0,144.0,20.0,N,,HDPK Dharmasena,VK Sharma,9,4,4,4.0,39,46.0
+980919,2016,Chandigarh,2016-04-17,League,bat,wickets,6.0,153.0,20.0,N,,S Ravi,C Shamshuddin,11,13,13,11.0,27,371.0
+980921,2016,Bangalore,2016-04-17,League,field,wickets,7.0,192.0,20.0,N,,VA Kulkarni,A Nand Kishore,14,3,3,3.0,18,494.0
+980923,2016,Hyderabad,2016-04-18,League,field,wickets,7.0,143.0,20.0,N,,HDPK Dharmasena,VK Sharma,15,9,15,15.0,28,161.0
+980925,2016,Chandigarh,2016-04-19,League,field,wickets,6.0,139.0,20.0,N,,S Ravi,C Shamshuddin,11,7,7,7.0,27,550.0
+980927,2016,Mumbai,2016-04-20,League,field,wickets,6.0,171.0,20.0,N,,AK Chaudhary,CK Nandan,9,14,9,9.0,39,524.0
+980929,2016,Rajkot,2016-04-21,League,field,wickets,10.0,136.0,20.0,N,,K Bharatan,HDPK Dharmasena,4,15,15,15.0,30,102.0
+980931,2016,Pune,2016-04-22,League,field,runs,13.0,186.0,20.0,N,,CB Gaffaney,VK Sharma,13,14,13,14.0,21,33.0
+980933,2016,Delhi,2016-04-23,League,field,runs,10.0,165.0,20.0,N,,S Ravi,C Shamshuddin,3,9,9,3.0,12,632.0
+980935,2016,Hyderabad,2016-04-23,League,field,wickets,5.0,144.0,20.0,N,,AK Chaudhary,CK Nandan,15,11,15,15.0,28,430.0
+980937,2016,Rajkot,2016-04-24,League,bat,wickets,6.0,181.0,20.0,N,,K Bharatan,BNJ Oxenford,4,14,14,4.0,30,699.0
+980939,2016,Pune,2016-04-24,League,field,wickets,2.0,161.0,20.0,N,,CB Gaffaney,A Nand Kishore,13,7,7,7.0,21,583.0
+980941,2016,Chandigarh,2016-04-25,League,field,runs,25.0,190.0,20.0,N,,Nitin Menon,RJ Tucker,11,9,11,9.0,27,472.0
+980943,2016,Hyderabad,2016-04-26,League,field,runs,34.0,61.0,11.0,N,D/L,AY Dandekar,CK Nandan,15,13,13,13.0,28,31.0
+980945,2016,Delhi,2016-04-27,League,field,runs,1.0,173.0,20.0,N,,M Erasmus,S Ravi,3,4,3,4.0,12,136.0
+980947,2016,Mumbai,2016-04-28,League,field,wickets,6.0,175.0,20.0,N,,Nitin Menon,RJ Tucker,9,7,9,9.0,39,524.0
+980949,2016,Pune,2016-04-29,League,field,wickets,3.0,196.0,20.0,N,,CB Gaffaney,BNJ Oxenford,13,4,4,4.0,21,191.0
+980951,2016,Delhi,2016-04-30,League,field,runs,27.0,187.0,20.0,N,,KN Ananthapadmanabhan,M Erasmus,3,7,7,3.0,12,147.0
+980953,2016,Hyderabad,2016-04-30,League,field,runs,15.0,195.0,20.0,N,,AK Chaudhary,HDPK Dharmasena,15,14,14,15.0,28,161.0
+980955,2016,Rajkot,2016-05-01,League,field,runs,23.0,155.0,20.0,N,,BNJ Oxenford,VK Sharma,4,11,4,11.0,30,61.0
+980957,2016,Pune,2016-05-01,League,field,wickets,8.0,160.0,20.0,N,,AY Dandekar,RJ Tucker,13,9,9,9.0,21,524.0
+980959,2016,Bangalore,2016-05-02,League,field,wickets,5.0,186.0,20.0,N,,M Erasmus,S Ravi,14,7,7,7.0,18,42.0
+980961,2016,Rajkot,2016-05-03,League,field,wickets,8.0,150.0,20.0,N,,CB Gaffaney,BNJ Oxenford,4,3,3,3.0,30,538.0
+980963,2016,Kolkata,2016-05-04,League,field,runs,7.0,165.0,20.0,N,,AK Chaudhary,HDPK Dharmasena,7,11,11,7.0,11,42.0
+980965,2016,Delhi,2016-05-05,League,field,wickets,7.0,163.0,20.0,N,,C Shamshuddin,RJ Tucker,3,13,13,13.0,12,53.0
+980967,2016,Hyderabad,2016-05-06,League,field,wickets,5.0,127.0,20.0,N,,M Erasmus,S Ravi,15,4,15,15.0,28,102.0
+980969,2016,Bangalore,2016-05-07,League,field,wickets,7.0,192.0,20.0,N,,CB Gaffaney,BNJ Oxenford,14,13,14,14.0,18,699.0
+980971,2016,Chandigarh,2016-05-07,League,field,runs,9.0,182.0,20.0,N,,HDPK Dharmasena,CK Nandan,11,3,3,11.0,27,404.0
+980973,2016,Visakhapatnam,2016-05-08,League,field,runs,85.0,178.0,20.0,N,,S Ravi,C Shamshuddin,9,15,9,15.0,9,14.0
+980975,2016,Kolkata,2016-05-08,League,field,wickets,5.0,159.0,20.0,N,,M Erasmus,RJ Tucker,7,4,4,4.0,11,464.0
+980977,2016,Chandigarh,2016-05-09,League,field,runs,1.0,176.0,20.0,N,,AK Chaudhary,HDPK Dharmasena,11,14,11,14.0,27,620.0
+980979,2016,Visakhapatnam,2016-05-10,League,bat,runs,4.0,138.0,20.0,N,,CB Gaffaney,VK Sharma,13,15,15,15.0,9,22.0
+980981,2016,Bangalore,2016-05-11,League,field,wickets,6.0,152.0,20.0,N,,AY Dandekar,C Shamshuddin,14,9,9,9.0,18,308.0
+980983,2016,Hyderabad,2016-05-12,League,field,wickets,7.0,147.0,20.0,N,,K Bharatan,M Erasmus,15,3,3,3.0,28,136.0
+980985,2016,Visakhapatnam,2016-05-13,League,bat,wickets,7.0,125.0,20.0,N,,HDPK Dharmasena,CK Nandan,9,11,9,11.0,9,404.0
+980987,2016,Bangalore,2016-05-14,League,field,runs,144.0,249.0,20.0,N,,AY Dandekar,VK Sharma,14,4,4,14.0,18,33.0
+980989,2016,Kolkata,2016-05-14,League,bat,wickets,8.0,66.0,9.0,N,D/L,A Nand Kishore,BNJ Oxenford,7,13,13,7.0,11,731.0
+980991,2016,Chandigarh,2016-05-15,League,bat,wickets,7.0,180.0,20.0,N,,KN Ananthapadmanabhan,M Erasmus,11,15,11,15.0,27,232.0
+980993,2016,Visakhapatnam,2016-05-15,League,field,runs,80.0,207.0,20.0,N,,Nitin Menon,CK Nandan,9,3,3,9.0,9,308.0
+980995,2016,Kolkata,2016-05-16,League,field,wickets,9.0,184.0,20.0,N,,CB Gaffaney,A Nand Kishore,7,14,14,14.0,11,699.0
+980997,2016,Visakhapatnam,2016-05-17,League,field,runs,19.0,58.0,11.0,N,D/L,Nitin Menon,C Shamshuddin,13,3,13,13.0,9,31.0
+980999,2016,Bangalore,2016-05-18,League,field,runs,82.0,203.0,14.0,N,D/L,KN Ananthapadmanabhan,M Erasmus,14,11,11,14.0,18,699.0
+981001,2016,Kanpur,2016-05-19,League,field,wickets,6.0,125.0,20.0,N,,AK Chaudhary,CK Nandan,4,7,4,4.0,13,191.0
+981003,2016,Raipur,2016-05-20,League,field,wickets,6.0,159.0,20.0,N,,A Nand Kishore,BNJ Oxenford,3,15,3,3.0,32,312.0
+981005,2016,Visakhapatnam,2016-05-21,League,bat,wickets,4.0,173.0,20.0,N,,HDPK Dharmasena,Nitin Menon,13,11,11,13.0,9,408.0
+981007,2016,Kanpur,2016-05-21,League,field,wickets,6.0,173.0,20.0,N,,AK Chaudhary,CK Nandan,4,9,4,4.0,13,600.0
+981009,2016,Kolkata,2016-05-22,League,field,runs,22.0,172.0,20.0,N,,KN Ananthapadmanabhan,M Erasmus,7,15,15,7.0,11,731.0
+981011,2016,Raipur,2016-05-22,League,field,wickets,6.0,139.0,20.0,N,,A Nand Kishore,BNJ Oxenford,3,14,14,14.0,32,699.0
+981013,2016,Bangalore,2016-05-24,Qualifier 1,field,wickets,4.0,159.0,20.0,N,,AK Chaudhary,HDPK Dharmasena,4,14,14,14.0,18,33.0
+981015,2016,Delhi,2016-05-25,Elimination Final,field,runs,22.0,163.0,20.0,N,,M Erasmus,C Shamshuddin,15,7,7,15.0,12,378.0
+981017,2016,Delhi,2016-05-27,Qualifier 2,field,wickets,4.0,163.0,20.0,N,,M Erasmus,CK Nandan,4,15,15,15.0,12,161.0
+981019,2016,Bangalore,2016-05-29,Final,bat,runs,8.0,209.0,20.0,N,,HDPK Dharmasena,BNJ Oxenford,14,15,15,15.0,18,114.0
+1082591,2017,Hyderabad,2017-04-05,League,field,runs,35.0,208.0,20.0,N,,AY Dandekar,NJ Llong,15,14,14,15.0,28,740.0
+1082592,2017,Pune,2017-04-06,League,field,wickets,7.0,185.0,20.0,N,,A Nand Kishore,S Ravi,13,9,13,13.0,21,618.0
+1082593,2017,Rajkot,2017-04-07,League,field,wickets,10.0,184.0,20.0,N,,Nitin Menon,CK Nandan,4,7,7,7.0,30,133.0
+1082594,2017,Indore,2017-04-08,League,field,wickets,6.0,164.0,20.0,N,,AK Chaudhary,C Shamshuddin,11,13,11,11.0,15,217.0
+1082595,2017,Bengaluru,2017-04-08,League,bat,runs,15.0,158.0,20.0,N,,S Ravi,VK Sharma,14,3,14,14.0,18,316.0
+1082596,2017,Hyderabad,2017-04-09,League,field,wickets,9.0,136.0,20.0,N,,A Deshmukh,NJ Llong,15,4,15,15.0,28,554.0
+1082597,2017,Mumbai,2017-04-09,League,field,wickets,4.0,179.0,20.0,N,,Nitin Menon,CK Nandan,9,7,9,9.0,39,434.0
+1082598,2017,Indore,2017-04-10,League,bat,wickets,8.0,149.0,20.0,N,,AK Chaudhary,C Shamshuddin,11,14,14,11.0,15,61.0
+1082599,2017,Pune,2017-04-11,League,field,runs,97.0,206.0,20.0,N,,AY Dandekar,S Ravi,13,3,13,3.0,21,632.0
+1082600,2017,Mumbai,2017-04-12,League,field,wickets,4.0,159.0,20.0,N,,Nitin Menon,CK Nandan,9,15,9,9.0,39,271.0
+1082601,2017,Kolkata,2017-04-13,League,field,wickets,8.0,171.0,20.0,N,,A Deshmukh,NJ Llong,7,11,7,7.0,11,617.0
+1082602,2017,Bangalore,2017-04-14,League,field,wickets,4.0,143.0,20.0,N,,KN Ananthapadmanabhan,AK Chaudhary,14,9,9,9.0,18,301.0
+1082603,2017,Rajkot,2017-04-14,League,field,wickets,7.0,172.0,20.0,N,,A Nand Kishore,S Ravi,4,13,4,4.0,30,49.0
+1082604,2017,Kolkata,2017-04-15,League,field,runs,17.0,173.0,20.0,N,,AY Dandekar,NJ Llong,7,15,15,7.0,11,550.0
+1082605,2017,Delhi,2017-04-15,League,bat,runs,51.0,189.0,20.0,N,,YC Barde,Nitin Menon,3,11,3,3.0,12,137.0
+1082606,2017,Mumbai,2017-04-16,League,field,wickets,6.0,177.0,20.0,N,,A Nand Kishore,S Ravi,9,4,9,9.0,39,434.0
+1082607,2017,Bangalore,2017-04-16,League,field,runs,27.0,162.0,20.0,N,,KN Ananthapadmanabhan,C Shamshuddin,14,13,14,13.0,18,109.0
+1082608,2017,Delhi,2017-04-17,League,bat,wickets,4.0,169.0,20.0,N,,Nitin Menon,CK Nandan,3,7,3,7.0,12,446.0
+1082609,2017,Hyderabad,2017-04-17,League,field,runs,5.0,160.0,20.0,N,,AY Dandekar,A Deshmukh,15,11,11,15.0,28,102.0
+1082610,2017,Rajkot,2017-04-18,League,field,runs,21.0,214.0,20.0,N,,S Ravi,VK Sharma,4,14,4,14.0,30,135.0
+1082611,2017,Hyderabad,2017-04-19,League,bat,runs,15.0,192.0,20.0,N,,CB Gaffaney,NJ Llong,15,3,15,15.0,28,325.0
+1082612,2017,Indore,2017-04-20,League,field,wickets,8.0,199.0,20.0,N,,M Erasmus,C Shamshuddin,11,9,9,9.0,15,262.0
+1082613,2017,Kolkata,2017-04-21,League,field,wickets,4.0,188.0,20.0,N,,CB Gaffaney,Nitin Menon,7,4,4,4.0,11,600.0
+1082614,2017,Mumbai,2017-04-22,League,field,runs,14.0,143.0,20.0,N,,A Nand Kishore,S Ravi,9,3,3,9.0,39,392.0
+1082615,2017,Pune,2017-04-22,League,field,wickets,6.0,177.0,20.0,N,,AY Dandekar,A Deshmukh,13,15,13,13.0,21,408.0
+1082616,2017,Rajkot,2017-04-23,League,field,runs,26.0,189.0,20.0,N,,AK Chaudhary,M Erasmus,4,11,4,11.0,30,232.0
+1082617,2017,Kolkata,2017-04-23,League,field,runs,82.0,132.0,20.0,N,,CB Gaffaney,CK Nandan,7,14,14,7.0,11,446.0
+1082618,2017,Mumbai,2017-04-24,League,field,runs,3.0,161.0,20.0,N,,A Nand Kishore,S Ravi,9,13,9,13.0,39,109.0
+1082620,2017,Pune,2017-04-26,League,field,wickets,7.0,183.0,20.0,N,,AY Dandekar,NJ Llong,13,7,7,7.0,21,550.0
+1082621,2017,Bangalore,2017-04-27,League,field,wickets,7.0,135.0,20.0,N,,AK Chaudhary,C Shamshuddin,14,4,4,4.0,18,49.0
+1082622,2017,Kolkata,2017-04-28,League,field,wickets,7.0,161.0,20.0,N,,NJ Llong,S Ravi,7,3,7,7.0,11,208.0
+1082623,2017,Chandigarh,2017-04-28,League,field,runs,26.0,208.0,20.0,N,,Nitin Menon,CK Nandan,11,15,11,15.0,27,554.0
+1082624,2017,Pune,2017-04-29,League,field,runs,61.0,158.0,20.0,N,,KN Ananthapadmanabhan,M Erasmus,13,14,14,13.0,21,344.0
+1082625,2017,Rajkot,2017-04-29,League,bat,tie,,154.0,20.0,Y,,AK Chaudhary,CB Gaffaney,4,9,4,9.0,30,308.0
+1082626,2017,Chandigarh,2017-04-30,League,field,wickets,10.0,68.0,20.0,N,,YC Barde,CK Nandan,11,3,11,11.0,27,639.0
+1082627,2017,Hyderabad,2017-04-30,League,field,runs,48.0,210.0,20.0,N,,AY Dandekar,S Ravi,15,7,7,15.0,28,161.0
+1082628,2017,Mumbai,2017-05-01,League,bat,wickets,5.0,163.0,20.0,N,,AK Chaudhary,CB Gaffaney,9,14,14,9.0,39,524.0
+1082629,2017,Pune,2017-05-01,League,field,wickets,5.0,162.0,20.0,N,,M Erasmus,C Shamshuddin,13,4,13,13.0,21,109.0
+1082630,2017,Delhi,2017-05-02,League,field,wickets,6.0,186.0,20.0,N,,YC Barde,Nitin Menon,3,15,3,3.0,12,422.0
+1082631,2017,Kolkata,2017-05-03,League,field,wickets,4.0,156.0,20.0,N,,KN Ananthapadmanabhan,A Nand Kishore,7,13,13,13.0,11,518.0
+1082632,2017,Delhi,2017-05-04,League,field,wickets,7.0,209.0,20.0,N,,M Erasmus,Nitin Menon,3,4,3,3.0,12,538.0
+1082633,2017,Bangalore,2017-05-05,League,field,runs,19.0,139.0,20.0,N,,CB Gaffaney,C Shamshuddin,14,11,14,11.0,18,639.0
+1082634,2017,Hyderabad,2017-05-06,League,field,runs,12.0,149.0,20.0,N,,KN Ananthapadmanabhan,AK Chaudhary,15,13,15,13.0,28,264.0
+1082635,2017,Delhi,2017-05-06,League,field,runs,146.0,213.0,20.0,N,,Nitin Menon,CK Nandan,3,9,3,9.0,12,347.0
+1082636,2017,Bangalore,2017-05-07,League,field,wickets,6.0,159.0,20.0,N,,AY Dandekar,C Shamshuddin,14,7,7,7.0,18,617.0
+1082637,2017,Chandigarh,2017-05-07,League,field,wickets,6.0,190.0,20.0,N,,A Nand Kishore,VK Sharma,11,4,4,4.0,27,191.0
+1082638,2017,Hyderabad,2017-05-08,League,bat,wickets,7.0,139.0,20.0,N,,KN Ananthapadmanabhan,M Erasmus,15,9,9,15.0,28,562.0
+1082639,2017,Chandigarh,2017-05-09,League,field,runs,14.0,168.0,20.0,N,,A Nand Kishore,S Ravi,11,7,7,11.0,27,401.0
+1082640,2017,Kanpur,2017-05-10,League,field,wickets,2.0,196.0,20.0,N,,YC Barde,AK Chaudhary,4,3,3,3.0,13,623.0
+1082641,2017,Mumbai,2017-05-11,League,field,runs,7.0,231.0,20.0,N,,A Deshmukh,A Nand Kishore,9,11,9,11.0,39,721.0
+1082642,2017,Delhi,2017-05-12,League,bat,runs,7.0,169.0,20.0,N,,KN Ananthapadmanabhan,CK Nandan,3,13,3,3.0,12,312.0
+1082643,2017,Kanpur,2017-05-13,League,field,wickets,8.0,155.0,20.0,N,,AK Chaudhary,Nitin Menon,4,15,15,15.0,13,423.0
+1082644,2017,Kolkata,2017-05-13,League,field,runs,9.0,174.0,20.0,N,,A Nand Kishore,S Ravi,7,9,7,9.0,11,68.0
+1082645,2017,Pune,2017-05-14,League,field,wickets,9.0,74.0,20.0,N,,AY Dandekar,A Deshmukh,13,11,13,13.0,21,264.0
+1082646,2017,Delhi,2017-05-14,League,bat,runs,10.0,162.0,20.0,N,,CK Nandan,C Shamshuddin,3,14,14,14.0,12,234.0
+1082647,2017,Mumbai,2017-05-16,Qualifier 1,field,runs,20.0,163.0,20.0,N,,S Ravi,C Shamshuddin,9,13,9,13.0,39,723.0
+1082648,2017,Bangalore,2017-05-17,Eliminator,field,wickets,7.0,48.0,6.0,N,D/L,AK Chaudhary,Nitin Menon,15,7,7,7.0,18,446.0
+1082649,2017,Bangalore,2017-05-19,Qualifier 2,field,wickets,6.0,108.0,20.0,N,,NJ Llong,Nitin Menon,9,7,9,9.0,18,327.0
+1082650,2017,Hyderabad,2017-05-21,Final,bat,runs,1.0,130.0,20.0,N,,NJ Llong,S Ravi,9,13,9,9.0,28,308.0
+1136561,2018,Mumbai,2018-04-07,League,field,wickets,1.0,166.0,20.0,N,,CB Gaffaney,A Nand Kishore,9,1,1,1.0,39,168.0
+1136562,2018,Chandigarh,2018-04-08,League,field,wickets,6.0,167.0,20.0,N,,KN Ananthapadmanabhan,RJ Tucker,3,11,11,11.0,27,314.0
+1136563,2018,Kolkata,2018-04-08,League,field,wickets,4.0,177.0,20.0,N,,A Deshmukh,C Shamshuddin,14,7,7,7.0,11,617.0
+1136564,2018,Hyderabad,2018-04-09,League,field,wickets,9.0,126.0,20.0,N,,NJ Llong,VA Kulkarni,12,15,15,15.0,28,562.0
+1136565,2018,Chennai,2018-04-10,League,field,wickets,5.0,203.0,20.0,N,,AK Chaudhary,CB Gaffaney,7,1,1,1.0,19,633.0
+1136566,2018,Jaipur,2018-04-11,League,field,runs,10.0,71.0,6.0,N,D/L,KN Ananthapadmanabhan,Nitin Menon,12,3,3,12.0,31,632.0
+1136567,2018,Hyderabad,2018-04-12,League,field,wickets,1.0,148.0,20.0,N,,CK Nandan,NJ Llong,9,15,15,15.0,28,554.0
+1136568,2018,Bengaluru,2018-04-13,League,field,wickets,4.0,156.0,20.0,N,,A Deshmukh,S Ravi,11,14,14,14.0,18,695.0
+1136569,2018,Mumbai,2018-04-14,League,field,wickets,7.0,195.0,20.0,N,,KN Ananthapadmanabhan,Nitin Menon,9,3,3,3.0,39,272.0
+1136570,2018,Kolkata,2018-04-14,League,field,wickets,5.0,139.0,20.0,N,,AK Chaudhary,A Nand Kishore,7,15,15,15.0,11,106.0
+1136571,2018,Bengaluru,2018-04-15,League,field,runs,19.0,218.0,20.0,N,,C Shamshuddin,S Ravi,12,14,14,12.0,18,632.0
+1136572,2018,Chandigarh,2018-04-15,League,field,runs,4.0,198.0,20.0,N,,CK Nandan,VA Kulkarni,11,1,1,11.0,27,135.0
+1136573,2018,Kolkata,2018-04-16,League,field,runs,71.0,201.0,20.0,N,,AK Chaudhary,A Nand Kishore,7,3,3,7.0,11,434.0
+1136574,2018,Mumbai,2018-04-17,League,field,runs,46.0,214.0,20.0,N,,Nitin Menon,RJ Tucker,9,14,14,9.0,39,524.0
+1136575,2018,Jaipur,2018-04-18,League,field,wickets,7.0,161.0,20.0,N,,A Deshmukh,S Ravi,12,7,7,7.0,31,434.0
+1136576,2018,Chandigarh,2018-04-19,League,bat,runs,15.0,194.0,20.0,N,,AK Chaudhary,NJ Llong,11,15,11,11.0,27,135.0
+1136577,2018,Pune,2018-04-20,League,field,runs,64.0,205.0,20.0,N,,KN Ananthapadmanabhan,Nitin Menon,1,12,12,1.0,21,620.0
+1136578,2018,Kolkata,2018-04-21,League,field,wickets,9.0,125.0,13.0,N,D/L,A Deshmukh,C Shamshuddin,7,11,11,11.0,11,314.0
+1136579,2018,Bengaluru,2018-04-21,League,field,wickets,6.0,175.0,20.0,N,,CB Gaffaney,CK Nandan,3,14,14,14.0,18,33.0
+1136580,2018,Hyderabad,2018-04-22,League,field,runs,4.0,183.0,20.0,N,,AK Chaudhary,VA Kulkarni,1,15,15,1.0,28,68.0
+1136581,2018,Jaipur,2018-04-22,League,bat,wickets,3.0,168.0,20.0,N,,KN Ananthapadmanabhan,RJ Tucker,9,12,9,12.0,31,261.0
+1136582,2018,Delhi,2018-04-23,League,field,runs,4.0,144.0,20.0,N,,A Nand Kishore,CK Nandan,11,3,3,11.0,1,63.0
+1136583,2018,Mumbai,2018-04-24,League,field,runs,31.0,119.0,20.0,N,,C Shamshuddin,S Ravi,15,9,9,15.0,39,554.0
+1136584,2018,Bengaluru,2018-04-25,League,field,wickets,5.0,206.0,20.0,N,,NJ Llong,VK Sharma,14,1,1,1.0,18,408.0
+1136585,2018,Hyderabad,2018-04-26,League,field,runs,13.0,133.0,20.0,N,,CK Nandan,YC Barde,15,11,11,15.0,28,63.0
+1136586,2018,Delhi,2018-04-27,League,field,runs,55.0,220.0,20.0,N,,C Shamshuddin,S Ravi,3,7,7,3.0,1,623.0
+1136587,2018,Pune,2018-04-28,League,field,wickets,8.0,170.0,20.0,N,,CB Gaffaney,Nitin Menon,1,9,9,9.0,21,524.0
+1136588,2018,Jaipur,2018-04-29,League,bat,runs,11.0,152.0,20.0,N,,BNJ Oxenford,A Nand Kishore,15,12,15,15.0,31,325.0
+1136589,2018,Bengaluru,2018-04-29,League,field,wickets,6.0,176.0,20.0,N,,AK Chaudhary,NJ Llong,14,7,7,7.0,18,133.0
+1136590,2018,Pune,2018-04-30,League,field,runs,13.0,212.0,20.0,N,,AY Dandekar,C Shamshuddin,1,3,3,1.0,21,620.0
+1136591,2018,Bengaluru,2018-05-01,League,field,runs,14.0,168.0,20.0,N,,M Erasmus,Nitin Menon,14,9,9,14.0,18,675.0
+1136592,2018,Delhi,2018-05-02,League,field,runs,4.0,151.0,12.0,N,D/L,CK Nandan,VK Sharma,3,12,12,3.0,1,538.0
+1136593,2018,Kolkata,2018-05-03,League,field,wickets,6.0,178.0,20.0,N,,A Deshmukh,HDPK Dharmasena,1,7,7,7.0,11,617.0
+1136594,2018,Indore,2018-05-04,League,field,wickets,6.0,175.0,20.0,N,,AY Dandekar,S Ravi,11,9,9,9.0,15,583.0
+1136595,2018,Pune,2018-05-05,League,field,wickets,6.0,128.0,20.0,N,,Nitin Menon,YC Barde,14,1,1,1.0,21,516.0
+1136596,2018,Hyderabad,2018-05-05,League,bat,wickets,7.0,164.0,20.0,N,,BNJ Oxenford,CK Nandan,3,15,3,15.0,28,554.0
+1136597,2018,Mumbai,2018-05-06,League,field,runs,13.0,182.0,20.0,N,,A Deshmukh,HDPK Dharmasena,9,7,7,9.0,39,231.0
+1136598,2018,Indore,2018-05-06,League,field,wickets,6.0,153.0,20.0,N,,C Shamshuddin,S Ravi,12,11,11,11.0,15,427.0
+1136599,2018,Hyderabad,2018-05-07,League,field,runs,5.0,147.0,20.0,N,,BNJ Oxenford,VK Sharma,15,14,14,15.0,28,325.0
+1136600,2018,Jaipur,2018-05-08,League,bat,runs,15.0,159.0,20.0,N,,M Erasmus,Nitin Menon,12,11,12,12.0,31,262.0
+1136601,2018,Kolkata,2018-05-09,League,field,runs,102.0,211.0,20.0,N,,KN Ananthapadmanabhan,AK Chaudhary,9,7,7,9.0,11,250.0
+1136602,2018,Delhi,2018-05-10,League,bat,wickets,9.0,188.0,20.0,N,,AY Dandekar,C Shamshuddin,3,15,3,15.0,1,562.0
+1136603,2018,Jaipur,2018-05-11,League,bat,wickets,4.0,177.0,20.0,N,,M Erasmus,YC Barde,1,12,1,12.0,31,262.0
+1136604,2018,Indore,2018-05-12,League,field,runs,31.0,246.0,20.0,N,,CK Nandan,VK Sharma,7,11,11,7.0,15,617.0
+1136605,2018,Delhi,2018-05-12,League,field,wickets,5.0,182.0,20.0,N,,KN Ananthapadmanabhan,HDPK Dharmasena,3,14,14,14.0,1,33.0
+1136606,2018,Pune,2018-05-13,League,field,wickets,8.0,180.0,20.0,N,,M Erasmus,YC Barde,15,1,1,1.0,21,68.0
+1136607,2018,Mumbai,2018-05-13,League,field,wickets,7.0,169.0,20.0,N,,Nitin Menon,S Ravi,9,12,12,12.0,39,262.0
+1136608,2018,Indore,2018-05-14,League,field,wickets,10.0,89.0,20.0,N,,BNJ Oxenford,VK Sharma,11,14,14,14.0,15,695.0
+1136609,2018,Kolkata,2018-05-15,League,field,wickets,6.0,143.0,20.0,N,,AK Chaudhary,HDPK Dharmasena,12,7,7,7.0,11,333.0
+1136610,2018,Mumbai,2018-05-16,League,field,runs,3.0,187.0,20.0,N,,M Erasmus,Nitin Menon,9,11,11,9.0,39,271.0
+1136611,2018,Bengaluru,2018-05-17,League,field,runs,14.0,219.0,20.0,N,,AY Dandekar,S Ravi,14,15,15,14.0,18,33.0
+1136612,2018,Delhi,2018-05-18,League,field,runs,34.0,163.0,20.0,N,,HDPK Dharmasena,VA Kulkarni,3,1,1,3.0,1,234.0
+1136613,2018,Jaipur,2018-05-19,League,bat,runs,30.0,165.0,20.0,N,,BNJ Oxenford,VK Sharma,12,14,12,12.0,31,564.0
+1136614,2018,Hyderabad,2018-05-19,League,bat,wickets,5.0,173.0,20.0,N,,AK Chaudhary,S Ravi,15,7,15,7.0,28,133.0
+1136615,2018,Delhi,2018-05-20,League,bat,runs,11.0,175.0,20.0,N,,HDPK Dharmasena,CK Nandan,3,9,3,3.0,1,11.0
+1136616,2018,Pune,2018-05-20,League,field,wickets,5.0,154.0,20.0,N,,Nitin Menon,YC Barde,11,1,1,1.0,21,337.0
+1136617,2018,Mumbai,2018-05-22,Qualifier 1,field,wickets,2.0,140.0,20.0,N,,C Shamshuddin,M Erasmus,15,1,1,1.0,39,202.0
+1136618,2018,Kolkata,2018-05-23,Eliminator,field,runs,25.0,170.0,20.0,N,,AK Chaudhary,Nitin Menon,7,12,12,7.0,11,42.0
+1136619,2018,Kolkata,2018-05-25,Qualifier 2,field,runs,14.0,175.0,20.0,N,,HDPK Dharmasena,Nitin Menon,15,7,7,15.0,11,554.0
+1136620,2018,Mumbai,2018-05-27,Final,field,wickets,8.0,179.0,20.0,N,,M Erasmus,S Ravi,15,1,1,1.0,39,620.0
+1175356,2019,Chennai,2019-03-23,League,field,wickets,7.0,71.0,20.0,N,,AY Dandekar,BNJ Oxenford,14,1,1,1.0,19,235.0
+1175357,2019,Kolkata,2019-03-24,League,field,wickets,6.0,182.0,20.0,N,,AK Chaudhary,CB Gaffaney,15,7,7,7.0,11,42.0
+1175358,2019,Mumbai,2019-03-24,League,field,runs,37.0,214.0,20.0,N,,S Ravi,YC Barde,3,9,9,3.0,39,538.0
+1175359,2019,Jaipur,2019-03-25,League,field,runs,14.0,185.0,20.0,N,,C Shamshuddin,KN Ananthapadmanabhan,11,12,12,11.0,31,135.0
+1175360,2019,Delhi,2019-03-26,League,bat,wickets,6.0,148.0,20.0,N,,M Erasmus,Nitin Menon,3,1,3,1.0,1,620.0
+1175361,2019,Kolkata,2019-03-27,League,field,runs,28.0,219.0,20.0,N,,AK Chaudhary,VA Kulkarni,7,11,11,7.0,11,42.0
+1175362,2019,Bengaluru,2019-03-28,League,field,runs,6.0,188.0,20.0,N,,CK Nandan,S Ravi,9,14,14,9.0,18,271.0
+1175363,2019,Hyderabad,2019-03-29,League,bat,wickets,5.0,199.0,20.0,N,,BNJ Oxenford,C Shamshuddin,12,15,12,15.0,28,554.0
+1175364,2019,Chandigarh,2019-03-30,League,field,wickets,8.0,177.0,20.0,N,,CB Gaffaney,VA Kulkarni,9,11,11,11.0,27,373.0
+1175365,2019,Delhi,2019-03-30,League,field,tie,,186.0,20.0,Y,,AY Dandekar,Nitin Menon,7,3,3,3.0,1,486.0
+1175366,2019,Hyderabad,2019-03-31,League,field,runs,118.0,232.0,20.0,N,,KN Ananthapadmanabhan,S Ravi,15,14,14,15.0,28,276.0
+1175367,2019,Chennai,2019-03-31,League,field,runs,8.0,176.0,20.0,N,,CK Nandan,YC Barde,1,12,12,1.0,19,408.0
+1175368,2019,Chandigarh,2019-04-01,League,field,runs,14.0,167.0,20.0,N,,AK Chaudhary,CB Gaffaney,11,3,3,11.0,27,606.0
+1175369,2019,Jaipur,2019-04-02,League,field,wickets,7.0,159.0,20.0,N,,AY Dandekar,M Erasmus,14,12,12,12.0,31,564.0
+1175370,2019,Mumbai,2019-04-03,League,field,runs,37.0,171.0,20.0,N,,BNJ Oxenford,RJ Tucker,9,1,1,9.0,39,231.0
+1175371,2019,Delhi,2019-04-04,League,field,wickets,5.0,130.0,20.0,N,,C Shamshuddin,KN Ananthapadmanabhan,3,15,15,15.0,1,276.0
+1175372,2019,Bengaluru,2019-04-05,League,field,wickets,5.0,206.0,20.0,N,,AK Chaudhary,CB Gaffaney,14,7,7,7.0,18,42.0
+1178393,2019,Chennai,2019-04-06,League,bat,runs,22.0,161.0,20.0,N,,KN Ananthapadmanabhan,RJ Tucker,1,11,1,1.0,19,235.0
+1178394,2019,Hyderabad,2019-04-06,League,field,runs,40.0,137.0,20.0,N,,AY Dandekar,Nitin Menon,9,15,15,9.0,28,62.0
+1178395,2019,Bengaluru,2019-04-07,League,field,wickets,4.0,150.0,20.0,N,,S Ravi,YC Barde,14,3,3,3.0,18,295.0
+1178396,2019,Jaipur,2019-04-07,League,field,wickets,8.0,140.0,20.0,N,,AK Chaudhary,CB Gaffaney,12,7,7,7.0,31,229.0
+1178397,2019,Chandigarh,2019-04-08,League,field,wickets,6.0,151.0,20.0,N,,AY Dandekar,M Erasmus,15,11,11,11.0,27,314.0
+1178398,2019,Chennai,2019-04-09,League,field,wickets,7.0,109.0,20.0,N,,C Shamshuddin,RJ Tucker,7,1,1,1.0,19,180.0
+1178399,2019,Mumbai,2019-04-10,League,field,wickets,3.0,198.0,20.0,N,,S Ravi,YC Barde,11,9,9,9.0,39,301.0
+1178400,2019,Jaipur,2019-04-11,League,field,wickets,4.0,152.0,20.0,N,,BNJ Oxenford,UV Gandhe,12,1,1,1.0,31,408.0
+1178401,2019,Kolkata,2019-04-12,League,field,wickets,7.0,179.0,20.0,N,,CK Nandan,YC Barde,7,3,3,3.0,11,562.0
+1178402,2019,Mumbai,2019-04-13,League,field,wickets,4.0,188.0,20.0,N,,A Nand Kishore,Nitin Menon,9,12,12,12.0,39,262.0
+1178403,2019,Chandigarh,2019-04-13,League,field,wickets,8.0,174.0,20.0,N,,S Ravi,UV Gandhe,11,14,14,14.0,27,33.0
+1178404,2019,Kolkata,2019-04-14,League,field,wickets,5.0,162.0,20.0,N,,CK Nandan,RJ Tucker,7,1,1,1.0,11,248.0
+1178405,2019,Hyderabad,2019-04-14,League,field,runs,39.0,156.0,20.0,N,,AK Chaudhary,BNJ Oxenford,3,15,15,3.0,28,317.0
+1178406,2019,Mumbai,2019-04-15,League,field,wickets,5.0,172.0,20.0,N,,M Erasmus,Nitin Menon,14,9,9,9.0,39,604.0
+1178407,2019,Chandigarh,2019-04-16,League,field,runs,12.0,183.0,20.0,N,,AK Chaudhary,VA Kulkarni,11,12,12,11.0,27,495.0
+1178408,2019,Hyderabad,2019-04-17,League,bat,wickets,6.0,133.0,20.0,N,,IJ Gould,UV Gandhe,1,15,1,15.0,28,161.0
+1178409,2019,Delhi,2019-04-18,League,bat,runs,40.0,169.0,20.0,N,,BNJ Oxenford,NJ Llong,9,3,9,9.0,1,231.0
+1178410,2019,Kolkata,2019-04-19,League,field,runs,10.0,214.0,20.0,N,,IJ Gould,Nitin Menon,14,7,7,14.0,11,699.0
+1178411,2019,Jaipur,2019-04-20,League,field,wickets,5.0,162.0,20.0,N,,S Ravi,YC Barde,9,12,12,12.0,31,618.0
+1178412,2019,Delhi,2019-04-20,League,field,wickets,5.0,164.0,20.0,N,,C Shamshuddin,UV Gandhe,11,3,3,3.0,1,623.0
+1178413,2019,Hyderabad,2019-04-21,League,field,wickets,9.0,160.0,20.0,N,,NJ Llong,Nitin Menon,7,15,15,15.0,28,310.0
+1178414,2019,Bengaluru,2019-04-21,League,field,runs,1.0,162.0,20.0,N,,RJ Tucker,VA Kulkarni,14,1,1,14.0,18,472.0
+1178415,2019,Jaipur,2019-04-22,League,field,wickets,6.0,192.0,20.0,N,,A Nand Kishore,S Ravi,12,3,3,3.0,31,538.0
+1178416,2019,Chennai,2019-04-23,League,field,wickets,6.0,176.0,20.0,N,,AK Chaudhary,NJ Llong,15,1,1,1.0,19,620.0
+1178417,2019,Bengaluru,2019-04-24,League,field,runs,17.0,203.0,20.0,N,,BNJ Oxenford,C Shamshuddin,14,11,11,14.0,18,33.0
+1178418,2019,Kolkata,2019-04-25,League,field,wickets,3.0,176.0,20.0,N,,AY Dandekar,IJ Gould,7,12,12,12.0,11,706.0
+1178419,2019,Chennai,2019-04-26,League,field,runs,46.0,156.0,20.0,N,,AK Chaudhary,NJ Llong,9,1,1,9.0,19,524.0
+1178420,2019,Jaipur,2019-04-27,League,field,wickets,7.0,161.0,20.0,N,,A Nand Kishore,YC Barde,15,12,12,12.0,31,264.0
+1178421,2019,Delhi,2019-04-28,League,bat,runs,16.0,188.0,20.0,N,,BNJ Oxenford,KN Ananthapadmanabhan,3,14,3,3.0,1,562.0
+1178422,2019,Kolkata,2019-04-28,League,field,runs,34.0,233.0,20.0,N,,IJ Gould,Nitin Menon,7,9,9,7.0,11,42.0
+1178423,2019,Hyderabad,2019-04-29,League,field,runs,45.0,213.0,20.0,N,,CK Nandan,S Ravi,15,11,11,15.0,28,161.0
+1178424,2019,Bengaluru,2019-04-30,League,field,no result,,63.0,5.0,N,,NJ Llong,UV Gandhe,14,12,12,,18,
+1178425,2019,Chennai,2019-05-01,League,field,runs,80.0,180.0,20.0,N,,AY Dandekar,Nitin Menon,1,3,3,1.0,19,408.0
+1178426,2019,Mumbai,2019-05-02,League,bat,tie,,163.0,20.0,Y,,CK Nandan,S Ravi,9,15,9,9.0,39,271.0
+1178427,2019,Chandigarh,2019-05-03,League,field,wickets,7.0,184.0,20.0,N,,BNJ Oxenford,C Shamshuddin,11,7,7,7.0,27,652.0
+1178428,2019,Delhi,2019-05-04,League,bat,wickets,5.0,116.0,20.0,N,,AY Dandekar,IJ Gould,12,3,12,3.0,1,11.0
+1178429,2019,Bengaluru,2019-05-04,League,field,wickets,4.0,176.0,20.0,N,,AK Chaudhary,NJ Llong,15,14,14,14.0,18,613.0
+1178430,2019,Chandigarh,2019-05-05,League,field,wickets,6.0,171.0,20.0,N,,C Shamshuddin,KN Ananthapadmanabhan,1,11,11,11.0,27,314.0
+1178431,2019,Mumbai,2019-05-05,League,field,wickets,9.0,134.0,20.0,N,,A Nand Kishore,CK Nandan,7,9,9,9.0,39,231.0
+1181764,2019,Chennai,2019-05-07,Qualifier 1,bat,wickets,6.0,132.0,20.0,N,,NJ Llong,Nitin Menon,1,9,1,9.0,19,583.0
+1181766,2019,Visakhapatnam,2019-05-08,Eliminator,field,wickets,2.0,163.0,20.0,N,,BNJ Oxenford,S Ravi,15,3,3,3.0,9,538.0
+1181767,2019,Visakhapatnam,2019-05-10,Qualifier 2,field,wickets,6.0,148.0,20.0,N,,BNJ Oxenford,S Ravi,3,1,1,1.0,9,202.0
+1181768,2019,Hyderabad,2019-05-12,Final,bat,runs,1.0,150.0,20.0,N,,IJ Gould,Nitin Menon,9,1,9,9.0,28,271.0
+1216492,2020/21,Abu Dhabi,2020-09-19,League,field,wickets,5.0,163.0,20.0,N,,CB Gaffaney,VK Sharma,9,1,1,1.0,34,68.0
+1216493,2020/21,,2020-09-20,League,field,tie,,158.0,20.0,Y,,AK Chaudhary,Nitin Menon,3,11,11,3.0,10,404.0
+1216534,2020/21,,2020-09-21,League,field,runs,10.0,164.0,20.0,N,,AY Dandekar,Nitin Menon,14,15,15,14.0,10,732.0
+1216496,2020/21,,2020-09-22,League,field,runs,16.0,217.0,20.0,N,,C Shamshuddin,VA Kulkarni,12,1,1,12.0,33,632.0
+1216508,2020/21,Abu Dhabi,2020-09-23,League,field,runs,49.0,196.0,20.0,N,,CB Gaffaney,S Ravi,9,7,7,9.0,34,524.0
+1216510,2020/21,,2020-09-24,League,field,runs,97.0,207.0,20.0,N,,AK Chaudhary,PR Reiffel,11,14,14,11.0,10,314.0
+1216539,2020/21,,2020-09-25,League,field,runs,44.0,176.0,20.0,N,,KN Ananthapadmanabhan,RK Illingworth,3,1,1,3.0,10,486.0
+1216545,2020/21,Abu Dhabi,2020-09-26,League,bat,wickets,7.0,143.0,20.0,N,,CB Gaffaney,VK Sharma,15,7,15,7.0,34,652.0
+1216527,2020/21,,2020-09-27,League,field,wickets,4.0,224.0,20.0,N,,RK Illingworth,K Srinivasan,11,12,12,12.0,33,632.0
+1216547,2020/21,,2020-09-28,League,field,tie,,202.0,20.0,Y,,Nitin Menon,PR Reiffel,14,9,9,14.0,10,33.0
+1216532,2020/21,Abu Dhabi,2020-09-29,League,field,runs,15.0,163.0,20.0,N,,VK Sharma,S Ravi,15,3,3,15.0,34,554.0
+1216504,2020/21,,2020-09-30,League,field,runs,37.0,175.0,20.0,N,,KN Ananthapadmanabhan,C Shamshuddin,7,12,12,7.0,10,646.0
+1216503,2020/21,Abu Dhabi,2020-10-01,League,field,runs,48.0,192.0,20.0,N,,VK Sharma,S Ravi,9,11,11,9.0,34,301.0
+1216516,2020/21,,2020-10-02,League,bat,runs,7.0,165.0,20.0,N,,AK Chaudhary,PR Reiffel,15,1,15,15.0,10,481.0
+1216514,2020/21,Abu Dhabi,2020-10-03,League,bat,wickets,8.0,155.0,20.0,N,,CB Gaffaney,S Ravi,12,14,12,14.0,34,732.0
+1216515,2020/21,,2020-10-03,League,field,runs,18.0,229.0,20.0,N,,VA Kulkarni,RK Illingworth,3,7,7,3.0,33,623.0
+1216513,2020/21,,2020-10-04,League,bat,wickets,10.0,179.0,20.0,N,,AY Dandekar,Nitin Menon,11,1,11,1.0,10,620.0
+1216538,2020/21,,2020-10-04,League,bat,runs,34.0,209.0,20.0,N,,KN Ananthapadmanabhan,RK Illingworth,9,15,9,9.0,33,673.0
+1216519,2020/21,,2020-10-05,League,field,runs,59.0,197.0,20.0,N,,Nitin Menon,YC Barde,3,14,14,3.0,10,61.0
+1216511,2020/21,Abu Dhabi,2020-10-06,League,bat,runs,57.0,194.0,20.0,N,,VK Sharma,S Ravi,9,12,9,9.0,34,583.0
+1216501,2020/21,Abu Dhabi,2020-10-07,League,bat,runs,10.0,168.0,20.0,N,,KN Ananthapadmanabhan,RK Illingworth,7,1,7,7.0,34,518.0
+1216542,2020/21,,2020-10-08,League,bat,runs,69.0,202.0,20.0,N,,AK Chaudhary,Nitin Menon,15,11,15,15.0,10,276.0
+1216500,2020/21,,2020-10-09,League,field,runs,46.0,185.0,20.0,N,,KN Ananthapadmanabhan,C Shamshuddin,3,12,12,3.0,33,495.0
+1216523,2020/21,Abu Dhabi,2020-10-10,League,bat,runs,2.0,165.0,20.0,N,,UV Gandhe,CB Gaffaney,7,11,7,7.0,34,306.0
+1216525,2020/21,,2020-10-10,League,bat,runs,37.0,170.0,20.0,N,,AK Chaudhary,PR Reiffel,14,1,14,14.0,10,699.0
+1216507,2020/21,,2020-10-11,League,bat,wickets,5.0,159.0,20.0,N,,YC Barde,PR Reiffel,15,12,15,12.0,10,513.0
+1216529,2020/21,Abu Dhabi,2020-10-11,League,bat,wickets,5.0,163.0,20.0,N,,CB Gaffaney,S Ravi,3,9,3,9.0,34,494.0
+1216540,2020/21,,2020-10-12,League,bat,runs,82.0,195.0,20.0,N,,RK Illingworth,K Srinivasan,14,7,14,14.0,33,33.0
+1216528,2020/21,,2020-10-13,League,bat,runs,20.0,168.0,20.0,N,,AK Chaudhary,PR Reiffel,1,15,1,1.0,10,516.0
+1216543,2020/21,,2020-10-14,League,bat,runs,13.0,162.0,20.0,N,,AK Chaudhary,Nitin Menon,3,12,3,3.0,10,16.0
+1216531,2020/21,,2020-10-15,League,bat,wickets,8.0,172.0,20.0,N,,KN Ananthapadmanabhan,C Shamshuddin,14,11,14,11.0,33,314.0
+1216526,2020/21,Abu Dhabi,2020-10-16,League,bat,wickets,8.0,149.0,20.0,N,,CB Gaffaney,VK Sharma,7,9,7,9.0,34,494.0
+1216509,2020/21,,2020-10-17,League,bat,wickets,5.0,180.0,20.0,N,,KN Ananthapadmanabhan,RK Illingworth,1,3,1,3.0,33,562.0
+1216522,2020/21,,2020-10-17,League,bat,wickets,7.0,178.0,20.0,N,,AK Chaudhary,Nitin Menon,12,14,12,14.0,10,33.0
+1216512,2020/21,Abu Dhabi,2020-10-18,League,field,tie,,164.0,20.0,Y,,PG Pathak,S Ravi,7,15,15,7.0,34,344.0
+1216517,2020/21,,2020-10-18,League,bat,tie,,177.0,20.0,Y,,Nitin Menon,PR Reiffel,9,11,9,11.0,10,314.0
+1216533,2020/21,Abu Dhabi,2020-10-19,League,bat,wickets,7.0,126.0,20.0,N,,CB Gaffaney,VK Sharma,1,12,1,12.0,34,262.0
+1216546,2020/21,,2020-10-20,League,bat,wickets,5.0,165.0,20.0,N,,C Shamshuddin,RK Illingworth,3,11,3,11.0,10,562.0
+1216494,2020/21,Abu Dhabi,2020-10-21,League,bat,wickets,8.0,85.0,20.0,N,,VK Sharma,S Ravi,7,14,7,14.0,34,423.0
+1216518,2020/21,,2020-10-22,League,field,wickets,8.0,155.0,20.0,N,,Nitin Menon,PR Reiffel,12,15,15,15.0,10,396.0
+1216521,2020/21,,2020-10-23,League,field,wickets,10.0,115.0,20.0,N,,C Shamshuddin,VA Kulkarni,1,9,9,9.0,33,673.0
+1216497,2020/21,Abu Dhabi,2020-10-24,League,field,runs,59.0,195.0,20.0,N,,CB Gaffaney,PG Pathak,7,3,3,7.0,34,150.0
+1216498,2020/21,,2020-10-24,League,field,runs,12.0,127.0,20.0,N,,AY Dandekar,PR Reiffel,11,15,15,11.0,10,141.0
+1216541,2020/21,Abu Dhabi,2020-10-25,League,bat,wickets,8.0,196.0,20.0,N,,UV Gandhe,VK Sharma,9,12,9,12.0,34,109.0
+1216544,2020/21,,2020-10-25,League,bat,wickets,8.0,146.0,20.0,N,,C Shamshuddin,RK Illingworth,14,1,14,1.0,10,520.0
+1216520,2020/21,,2020-10-26,League,field,wickets,8.0,150.0,20.0,N,,KN Ananthapadmanabhan,RK Illingworth,7,11,11,11.0,33,135.0
+1216524,2020/21,,2020-10-27,League,field,runs,88.0,220.0,20.0,N,,AK Chaudhary,Nitin Menon,15,3,3,15.0,10,721.0
+1216499,2020/21,Abu Dhabi,2020-10-28,League,field,wickets,5.0,165.0,20.0,N,,UV Gandhe,CB Gaffaney,14,9,9,9.0,34,583.0
+1216536,2020/21,,2020-10-29,League,field,wickets,6.0,173.0,20.0,N,,C Shamshuddin,RK Illingworth,7,1,1,1.0,10,520.0
+1216537,2020/21,Abu Dhabi,2020-10-30,League,field,wickets,7.0,186.0,20.0,N,,CB Gaffaney,S Ravi,11,12,12,12.0,34,109.0
+1216502,2020/21,,2020-10-31,League,field,wickets,5.0,121.0,20.0,N,,KN Ananthapadmanabhan,K Srinivasan,14,15,15,15.0,33,639.0
+1216535,2020/21,,2020-10-31,League,field,wickets,9.0,111.0,20.0,N,,YC Barde,PR Reiffel,3,9,9,9.0,10,250.0
+1216506,2020/21,Abu Dhabi,2020-11-01,League,field,wickets,9.0,154.0,20.0,N,,PG Pathak,VK Sharma,11,1,1,1.0,34,520.0
+1216530,2020/21,,2020-11-01,League,field,runs,60.0,192.0,20.0,N,,Nitin Menon,PR Reiffel,7,12,12,7.0,10,479.0
+1216505,2020/21,Abu Dhabi,2020-11-02,League,field,wickets,6.0,153.0,20.0,N,,CB Gaffaney,S Ravi,14,3,3,3.0,34,16.0
+1216495,2020/21,,2020-11-03,League,field,wickets,10.0,150.0,20.0,N,,C Shamshuddin,RK Illingworth,9,15,15,15.0,33,571.0
+1237177,2020/21,,2020-11-05,Qualifier 1,field,runs,57.0,201.0,20.0,N,,CB Gaffaney,Nitin Menon,9,3,3,9.0,10,271.0
+1237178,2020/21,Abu Dhabi,2020-11-06,Eliminator,field,wickets,6.0,132.0,20.0,N,,PR Reiffel,S Ravi,14,15,15,15.0,34,325.0
+1237180,2020/21,Abu Dhabi,2020-11-08,Qualifier 2,bat,runs,17.0,190.0,20.0,N,,PR Reiffel,S Ravi,3,15,3,3.0,34,404.0
+1237181,2020/21,,2020-11-10,Final,bat,wickets,5.0,157.0,20.0,N,,CB Gaffaney,Nitin Menon,3,9,3,9.0,10,673.0
+1254058,2021,Chennai,2021-04-09,League,field,wickets,2.0,160.0,20.0,N,,KN Ananthapadmanabhan,Nitin Menon,9,14,14,14.0,19,234.0
+1254059,2021,Mumbai,2021-04-10,League,field,wickets,7.0,189.0,20.0,N,,AK Chaudhary,VK Sharma,1,3,3,3.0,39,562.0
+1254060,2021,Chennai,2021-04-11,League,field,runs,10.0,188.0,20.0,N,,KN Ananthapadmanabhan,Nitin Menon,7,15,15,7.0,19,434.0
+1254061,2021,Mumbai,2021-04-12,League,field,runs,4.0,222.0,20.0,N,,AK Chaudhary,S Ravi,11,12,12,11.0,39,632.0
+1254062,2021,Chennai,2021-04-13,League,field,runs,10.0,153.0,20.0,N,,C Shamshuddin,CB Gaffaney,9,7,7,9.0,19,519.0
+1254063,2021,Chennai,2021-04-14,League,field,runs,6.0,150.0,20.0,N,,Nitin Menon,UV Gandhe,14,15,15,14.0,19,217.0
+1254064,2021,Mumbai,2021-04-15,League,field,wickets,3.0,148.0,20.0,N,,S Ravi,VK Sharma,3,12,12,12.0,39,264.0
+1254065,2021,Mumbai,2021-04-16,League,field,wickets,6.0,107.0,20.0,N,,AK Chaudhary,AY Dandekar,11,1,1,1.0,39,180.0
+1254066,2021,Chennai,2021-04-17,League,bat,runs,13.0,151.0,20.0,N,,CB Gaffaney,K Srinivasan,9,15,9,9.0,19,301.0
+1254067,2021,Chennai,2021-04-18,League,bat,runs,38.0,205.0,20.0,N,,C Shamshuddin,Nitin Menon,14,7,14,14.0,19,33.0
+1254068,2021,Mumbai,2021-04-18,League,field,wickets,6.0,196.0,20.0,N,,AK Chaudhary,PR Reiffel,11,3,3,3.0,39,562.0
+1254069,2021,Mumbai,2021-04-19,League,field,runs,45.0,189.0,20.0,N,,PR Reiffel,VK Sharma,1,12,12,1.0,39,399.0
+1254070,2021,Chennai,2021-04-20,League,bat,wickets,6.0,138.0,20.0,N,,C Shamshuddin,CB Gaffaney,9,3,9,3.0,19,11.0
+1254071,2021,Chennai,2021-04-21,League,bat,wickets,9.0,121.0,20.0,N,,K Srinivasan,Nitin Menon,11,15,11,15.0,19,276.0
+1254072,2021,Mumbai,2021-04-21,League,field,runs,18.0,221.0,20.0,N,,AY Dandekar,PR Reiffel,1,7,7,1.0,39,202.0
+1254073,2021,Mumbai,2021-04-22,League,field,wickets,10.0,178.0,20.0,N,,J Madanagopal,S Ravi,12,14,14,14.0,39,155.0
+1254074,2021,Chennai,2021-04-23,League,field,wickets,9.0,132.0,20.0,N,,C Shamshuddin,Nitin Menon,9,11,11,11.0,19,314.0
+1254075,2021,Mumbai,2021-04-24,League,field,wickets,6.0,134.0,20.0,N,,Navdeep Singh,S Ravi,7,12,12,12.0,39,136.0
+1254076,2021,Mumbai,2021-04-25,League,bat,runs,69.0,192.0,20.0,N,,AK Chaudhary,VK Sharma,1,14,1,1.0,39,516.0
+1254077,2021,Chennai,2021-04-25,League,bat,tie,,160.0,20.0,Y,,CB Gaffaney,KN Ananthapadmanabhan,3,15,3,3.0,19,486.0
+1254078,2021,Ahmedabad,2021-04-26,League,field,wickets,5.0,124.0,20.0,N,,PR Reiffel,YC Barde,11,7,7,7.0,22,199.0
+1254079,2021,Ahmedabad,2021-04-27,League,field,runs,1.0,172.0,20.0,N,,S Ravi,VK Sharma,14,3,3,14.0,22,33.0
+1254080,2021,Delhi,2021-04-28,League,bat,wickets,7.0,172.0,20.0,N,,C Shamshuddin,CK Nandan,15,1,15,1.0,1,520.0
+1254081,2021,Delhi,2021-04-29,League,field,wickets,7.0,172.0,20.0,N,,CB Gaffaney,KN Ananthapadmanabhan,12,9,9,9.0,1,494.0
+1254082,2021,Ahmedabad,2021-04-29,League,field,wickets,7.0,155.0,20.0,N,,AK Chaudhary,YC Barde,7,3,3,3.0,22,486.0
+1254083,2021,Ahmedabad,2021-04-30,League,field,runs,34.0,180.0,20.0,N,,S Ravi,VK Sharma,11,14,14,11.0,22,237.0
+1254084,2021,Delhi,2021-05-01,League,field,wickets,4.0,219.0,20.0,N,,KN Ananthapadmanabhan,CK Nandan,1,9,9,9.0,1,301.0
+1254085,2021,Delhi,2021-05-02,League,field,runs,55.0,221.0,20.0,N,,C Shamshuddin,CB Gaffaney,12,15,15,12.0,1,262.0
+1254086,2021,Ahmedabad,2021-05-02,League,field,wickets,7.0,167.0,20.0,N,,AK Chaudhary,AY Dandekar,11,3,3,3.0,22,373.0
+1254104,2021,Dubai,2021-09-19,League,bat,runs,20.0,157.0,20.0,N,,Nitin Menon,RK Illingworth,1,9,1,1.0,10,520.0
+1254087,2021,Abu Dhabi,2021-09-20,League,bat,wickets,9.0,93.0,20.0,N,,CB Gaffaney,S Ravi,14,7,14,7.0,40,150.0
+1254111,2021,Dubai,2021-09-21,League,field,runs,2.0,186.0,20.0,N,,AK Chaudhary,MA Gough,12,11,11,12.0,10,332.0
+1254105,2021,Dubai,2021-09-22,League,bat,wickets,8.0,135.0,20.0,N,,KN Ananthapadmanabhan,RK Illingworth,15,3,15,3.0,10,16.0
+1254096,2021,Abu Dhabi,2021-09-23,League,field,wickets,7.0,156.0,20.0,N,,S Ravi,VK Sharma,9,7,7,7.0,40,617.0
+1254113,2021,Sharjah,2021-09-24,League,field,wickets,6.0,157.0,20.0,N,,AK Chaudhary,Nitin Menon,14,1,1,1.0,33,168.0
+1254097,2021,Abu Dhabi,2021-09-25,League,field,runs,33.0,155.0,20.0,N,,CB Gaffaney,UV Gandhe,3,12,12,3.0,40,623.0
+1254107,2021,Sharjah,2021-09-25,League,field,runs,5.0,126.0,20.0,N,,RK Illingworth,YC Barde,11,15,15,11.0,33,279.0
+1254098,2021,Abu Dhabi,2021-09-26,League,bat,wickets,2.0,172.0,20.0,N,,CB Gaffaney,Tapan Sharma,7,1,7,1.0,40,516.0
+1254108,2021,Dubai,2021-09-26,League,field,runs,54.0,166.0,20.0,N,,AK Chaudhary,MA Gough,14,9,9,14.0,10,217.0
+1254100,2021,Dubai,2021-09-27,League,bat,wickets,7.0,165.0,20.0,N,,KN Ananthapadmanabhan,Navdeep Singh,12,15,12,15.0,10,272.0
+1254092,2021,Sharjah,2021-09-28,League,field,wickets,3.0,128.0,20.0,N,,Nitin Menon,HAS Khalid,3,7,7,7.0,33,617.0
+1254099,2021,Abu Dhabi,2021-09-28,League,field,wickets,6.0,136.0,20.0,N,,S Ravi,VK Sharma,11,9,9,9.0,40,301.0
+1254103,2021,Dubai,2021-09-29,League,field,wickets,7.0,150.0,20.0,N,,AY Dandekar,KN Ananthapadmanabhan,12,14,14,14.0,10,732.0
+1254091,2021,Sharjah,2021-09-30,League,field,wickets,6.0,135.0,20.0,N,,Nitin Menon,YC Barde,15,1,1,1.0,33,284.0
+1254102,2021,Dubai,2021-10-01,League,field,wickets,5.0,166.0,20.0,N,,KN Ananthapadmanabhan,RK Illingworth,7,11,11,11.0,10,314.0
+1254089,2021,Abu Dhabi,2021-10-02,League,field,wickets,7.0,190.0,20.0,N,,CB Gaffaney,VK Sharma,1,12,12,12.0,40,520.0
+1254112,2021,Sharjah,2021-10-02,League,field,wickets,4.0,130.0,20.0,N,,AK Chaudhary,MA Gough,9,3,3,3.0,33,61.0
+1254090,2021,Sharjah,2021-10-03,League,bat,runs,6.0,165.0,20.0,N,,KN Ananthapadmanabhan,RK Illingworth,14,11,14,14.0,33,217.0
+1254109,2021,Dubai,2021-10-03,League,bat,wickets,6.0,116.0,20.0,N,,J Madanagopal,MA Gough,15,7,15,7.0,10,652.0
+1254110,2021,Dubai,2021-10-04,League,field,wickets,3.0,137.0,20.0,N,,AK Chaudhary,Nitin Menon,1,3,3,3.0,10,61.0
+1254093,2021,Sharjah,2021-10-05,League,field,wickets,8.0,91.0,20.0,N,,AK Chaudhary,MA Gough,12,9,9,9.0,33,446.0
+1254095,2021,Abu Dhabi,2021-10-06,League,field,runs,4.0,142.0,20.0,N,,S Ravi,UV Gandhe,15,14,14,15.0,40,325.0
+1254094,2021,Dubai,2021-10-07,League,field,wickets,6.0,135.0,20.0,N,,K Srinivasan,RK Illingworth,1,11,11,11.0,10,314.0
+1254106,2021,Sharjah,2021-10-07,League,field,runs,86.0,172.0,20.0,N,,MA Gough,HAS Khalid,7,12,12,7.0,33,646.0
+1254088,2021,Abu Dhabi,2021-10-08,League,bat,runs,42.0,236.0,20.0,N,,Tapan Sharma,VK Sharma,9,15,9,9.0,40,250.0
+1254101,2021,Dubai,2021-10-08,League,field,wickets,7.0,165.0,20.0,N,,KN Ananthapadmanabhan,Nitin Menon,3,14,14,14.0,10,323.0
+1254114,2021,Dubai,2021-10-10,Qualifier 1,field,wickets,4.0,173.0,20.0,N,,Nitin Menon,RK Illingworth,3,1,1,1.0,10,520.0
+1254115,2021,Sharjah,2021-10-11,Eliminator,bat,wickets,4.0,139.0,20.0,N,,CB Gaffaney,VK Sharma,14,7,14,7.0,33,617.0
+1254116,2021,Sharjah,2021-10-13,Qualifier 2,field,wickets,3.0,136.0,20.0,N,,KN Ananthapadmanabhan,MA Gough,3,7,7,7.0,33,707.0
+1254117,2021,Dubai,2021-10-15,Final,field,runs,27.0,193.0,20.0,N,,Nitin Menon,RK Illingworth,1,7,7,1.0,10,202.0
+1304047,2022,Mumbai,2022-03-26,League,field,wickets,6.0,132.0,20.0,N,,AK Chaudhary,Nitin Menon,1,7,7,7.0,39,695.0
+1304048,2022,Mumbai,2022-03-27,League,field,wickets,4.0,178.0,20.0,N,,RJ Tucker,HAS Khalid,9,3,3,3.0,5,333.0
+1304049,2022,Mumbai,2022-03-27,League,field,wickets,5.0,206.0,20.0,N,,Nitin Menon,YC Barde,14,11,11,11.0,8,458.0
+1304050,2022,Mumbai,2022-03-28,League,field,wickets,5.0,159.0,20.0,N,,PG Pathak,VK Sharma,8,5,5,5.0,39,422.0
+1304051,2022,Pune,2022-03-29,League,field,runs,61.0,211.0,20.0,N,,BNJ Oxenford,UV Gandhe,12,15,15,12.0,21,632.0
+1304052,2022,Mumbai,2022-03-30,League,field,wickets,3.0,129.0,20.0,N,,J Madanagopal,Navdeep Singh,7,14,14,14.0,8,491.0
+1304053,2022,Mumbai,2022-03-31,League,field,wickets,6.0,211.0,20.0,N,,RJ Tucker,VK Sharma,1,8,8,8.0,5,198.0
+1304054,2022,Mumbai,2022-04-01,League,field,wickets,6.0,138.0,20.0,N,,AK Chaudhary,HAS Khalid,11,7,7,7.0,39,695.0
+1304055,2022,Mumbai,2022-04-02,League,field,runs,23.0,194.0,20.0,N,,Nitin Menon,PG Pathak,12,9,9,12.0,8,262.0
+1304056,2022,Pune,2022-04-02,League,field,runs,14.0,172.0,20.0,N,,KN Ananthapadmanabhan,UV Gandhe,5,3,3,5.0,21,344.0
+1304057,2022,Mumbai,2022-04-03,League,field,runs,54.0,181.0,20.0,N,,RJ Tucker,YC Barde,11,1,1,11.0,5,351.0
+1304058,2022,Mumbai,2022-04-04,League,field,runs,12.0,170.0,20.0,N,,J Madanagopal,Navdeep Singh,8,15,15,8.0,8,94.0
+1304059,2022,Mumbai,2022-04-05,League,field,wickets,4.0,170.0,20.0,N,,AK Chaudhary,HAS Khalid,12,14,14,14.0,39,306.0
+1304060,2022,Pune,2022-04-06,League,field,wickets,5.0,162.0,20.0,N,,BNJ Oxenford,KN Ananthapadmanabhan,9,7,7,7.0,21,479.0
+1304061,2022,Mumbai,2022-04-07,League,field,wickets,6.0,150.0,20.0,N,,RJ Tucker,Tapan Sharma,3,8,8,8.0,8,494.0
+1304062,2022,Mumbai,2022-04-08,League,field,wickets,6.0,190.0,20.0,N,,AK Chaudhary,VK Sharma,11,5,5,5.0,5,652.0
+1304063,2022,Mumbai,2022-04-09,League,field,wickets,8.0,155.0,20.0,N,,Navdeep Singh,Nitin Menon,1,15,15,15.0,8,75.0
+1304064,2022,Pune,2022-04-09,League,field,wickets,7.0,152.0,20.0,N,,BNJ Oxenford,KN Ananthapadmanabhan,9,14,14,14.0,21,86.0
+1304065,2022,Mumbai,2022-04-10,League,field,runs,44.0,216.0,20.0,N,,CB Gaffaney,J Madanagopal,3,7,7,3.0,5,333.0
+1304066,2022,Mumbai,2022-04-10,League,field,runs,3.0,166.0,20.0,N,,AK Chaudhary,Tapan Sharma,12,8,8,12.0,39,732.0
+1304067,2022,Mumbai,2022-04-11,League,field,wickets,8.0,163.0,20.0,N,,Chirra Ravikanthreddy,RJ Tucker,5,15,15,15.0,8,325.0
+1304068,2022,Mumbai,2022-04-12,League,field,runs,23.0,217.0,20.0,N,,Nitin Menon,N Pandit,1,14,14,1.0,8,563.0
+1304069,2022,Pune,2022-04-13,League,field,runs,12.0,199.0,20.0,N,,BNJ Oxenford,UV Gandhe,11,9,9,11.0,21,373.0
+1304070,2022,Mumbai,2022-04-14,League,field,runs,37.0,193.0,20.0,N,,CB Gaffaney,R Pandit,5,12,12,5.0,8,231.0
+1304071,2022,Mumbai,2022-04-15,League,field,wickets,7.0,176.0,20.0,N,,GR Sadashiv Iyer,VK Sharma,7,15,15,15.0,5,518.0
+1304072,2022,Mumbai,2022-04-16,League,field,runs,18.0,200.0,20.0,N,,AK Chaudhary,NA Patwardhan,8,9,9,8.0,5,314.0
+1304073,2022,Mumbai,2022-04-16,League,field,runs,16.0,190.0,20.0,N,,Chirra Ravikanthreddy,J Madanagopal,14,3,3,14.0,39,306.0
+1304074,2022,Mumbai,2022-04-17,League,field,wickets,7.0,152.0,20.0,N,,PG Pathak,R Pandit,11,15,15,15.0,8,697.0
+1304075,2022,Pune,2022-04-17,League,field,wickets,3.0,170.0,20.0,N,,KN Ananthapadmanabhan,UV Gandhe,1,5,5,5.0,21,160.0
+1304076,2022,Mumbai,2022-04-18,League,field,runs,7.0,218.0,20.0,N,,GR Sadashiv Iyer,VK Sharma,12,7,7,12.0,5,732.0
+1304077,2022,Mumbai,2022-04-19,League,field,runs,18.0,182.0,20.0,N,,CB Gaffaney,N Pandit,14,8,8,14.0,8,202.0
+1304078,2022,Mumbai,2022-04-20,League,field,wickets,9.0,116.0,20.0,N,,RJ Tucker,Tapan Sharma,11,3,3,3.0,5,333.0
+1304079,2022,Navi Mumbai,2022-04-21,League,field,wickets,3.0,156.0,20.0,N,,BNJ Oxenford,UV Gandhe,9,1,1,1.0,8,428.0
+1304080,2022,Mumbai,2022-04-22,League,field,runs,15.0,223.0,20.0,N,,NA Patwardhan,Nitin Menon,12,3,3,12.0,39,262.0
+1304081,2022,Navi Mumbai,2022-04-23,League,bat,runs,8.0,157.0,20.0,N,,KN Ananthapadmanabhan,UV Gandhe,5,7,5,5.0,8,554.0
+1304082,2022,Mumbai,2022-04-23,League,field,wickets,9.0,69.0,20.0,N,,Chirra Ravikanthreddy,J Madanagopal,14,15,15,15.0,5,355.0
+1304083,2022,Mumbai,2022-04-24,League,field,runs,36.0,169.0,20.0,N,,M Erasmus,HAS Khalid,8,9,9,8.0,39,314.0
+1304084,2022,Mumbai,2022-04-25,League,field,runs,11.0,188.0,20.0,N,,M Erasmus,Tapan Sharma,11,1,1,11.0,39,562.0
+1304085,2022,Pune,2022-04-26,League,field,runs,29.0,145.0,20.0,N,,BNJ Oxenford,KN Ananthapadmanabhan,12,14,14,12.0,21,503.0
+1304086,2022,Mumbai,2022-04-27,League,field,wickets,5.0,196.0,20.0,N,,CB Gaffaney,Navdeep Singh,15,5,5,5.0,39,697.0
+1304087,2022,Mumbai,2022-04-28,League,field,wickets,4.0,147.0,20.0,N,,AK Chaudhary,PG Pathak,7,3,3,3.0,39,333.0
+1304088,2022,Pune,2022-04-29,League,field,runs,20.0,154.0,20.0,N,,MA Gough,UV Gandhe,8,11,11,8.0,21,308.0
+1304089,2022,Mumbai,2022-04-30,League,bat,wickets,6.0,171.0,20.0,N,,HAS Khalid,VK Sharma,14,5,14,5.0,5,513.0
+1304090,2022,Navi Mumbai,2022-04-30,League,field,wickets,5.0,159.0,20.0,N,,BNJ Oxenford,YC Barde,12,9,9,9.0,8,583.0
+1304091,2022,Mumbai,2022-05-01,League,bat,runs,6.0,196.0,20.0,N,,Chirra Ravikanthreddy,CB Gaffaney,8,3,8,8.0,39,425.0
+1304092,2022,Pune,2022-05-01,League,field,runs,13.0,203.0,20.0,N,,AK Chaudhary,KN Ananthapadmanabhan,1,15,15,1.0,21,520.0
+1304093,2022,Mumbai,2022-05-02,League,field,wickets,7.0,153.0,20.0,N,,J Madanagopal,N Pandit,12,7,7,7.0,39,531.0
+1304094,2022,Navi Mumbai,2022-05-03,League,bat,wickets,8.0,144.0,20.0,N,,R Pandit,VK Sharma,5,11,5,11.0,8,295.0
+1304095,2022,Pune,2022-05-04,League,field,runs,13.0,174.0,20.0,N,,KN Ananthapadmanabhan,MA Gough,14,1,1,14.0,21,234.0
+1304096,2022,Mumbai,2022-05-05,League,field,runs,21.0,208.0,20.0,N,,Navdeep Singh,NA Patwardhan,3,15,15,3.0,5,161.0
+1304097,2022,Mumbai,2022-05-06,League,field,runs,5.0,178.0,20.0,N,,J Madanagopal,GR Sadashiv Iyer,9,5,5,9.0,5,676.0
+1304098,2022,Mumbai,2022-05-07,League,bat,wickets,6.0,190.0,20.0,N,,Chirra Ravikanthreddy,YC Barde,11,12,11,12.0,39,730.0
+1304099,2022,Pune,2022-05-07,League,field,runs,75.0,177.0,20.0,N,,AK Chaudhary,MA Gough,8,7,7,8.0,21,94.0
+1304100,2022,Mumbai,2022-05-08,League,bat,runs,67.0,193.0,20.0,N,,BNJ Oxenford,N Pandit,14,15,14,14.0,39,491.0
+1304101,2022,Navi Mumbai,2022-05-08,League,field,runs,91.0,209.0,20.0,N,,Nitin Menon,R Pandit,1,3,3,1.0,8,184.0
+1304102,2022,Navi Mumbai,2022-05-09,League,field,runs,52.0,166.0,20.0,N,,CB Gaffaney,GR Sadashiv Iyer,7,9,9,7.0,8,271.0
+1304103,2022,Pune,2022-05-10,League,bat,runs,62.0,145.0,20.0,N,,KN Ananthapadmanabhan,MA Gough,5,8,5,5.0,21,652.0
+1304104,2022,Navi Mumbai,2022-05-11,League,field,wickets,8.0,161.0,20.0,N,,NA Patwardhan,Nitin Menon,12,3,3,3.0,8,406.0
+1304105,2022,Mumbai,2022-05-12,League,field,wickets,5.0,98.0,20.0,N,,Chirra Ravikanthreddy,CB Gaffaney,1,9,9,9.0,39,189.0
+1304106,2022,Mumbai,2022-05-13,League,field,runs,54.0,210.0,20.0,N,,J Madanagopal,N Pandit,11,14,14,11.0,5,276.0
+1304107,2022,Pune,2022-05-14,League,bat,runs,54.0,178.0,20.0,N,,AK Chaudhary,KN Ananthapadmanabhan,7,15,7,7.0,21,42.0
+1304108,2022,Mumbai,2022-05-15,League,bat,wickets,7.0,134.0,20.0,N,,R Pandit,VK Sharma,1,5,1,5.0,39,721.0
+1304109,2022,Mumbai,2022-05-15,League,bat,runs,24.0,179.0,20.0,N,,PG Pathak,Tapan Sharma,12,8,12,12.0,5,673.0
+1304110,2022,Navi Mumbai,2022-05-16,League,field,runs,17.0,160.0,20.0,N,,GR Sadashiv Iyer,Nitin Menon,3,11,11,3.0,8,612.0
+1304111,2022,Mumbai,2022-05-17,League,field,runs,3.0,194.0,20.0,N,,CB Gaffaney,N Pandit,15,9,9,15.0,39,518.0
+1304112,2022,Navi Mumbai,2022-05-18,League,bat,runs,2.0,211.0,20.0,N,,R Pandit,YC Barde,8,7,8,8.0,8,494.0
+1304113,2022,Mumbai,2022-05-19,League,bat,wickets,8.0,169.0,20.0,N,,KN Ananthapadmanabhan,GR Sadashiv Iyer,5,14,5,14.0,39,699.0
+1304114,2022,Mumbai,2022-05-20,League,bat,wickets,5.0,151.0,20.0,N,,CB Gaffaney,NA Patwardhan,1,12,1,12.0,5,495.0
+1304115,2022,Mumbai,2022-05-21,League,field,wickets,5.0,160.0,20.0,N,,Nitin Menon,Tapan Sharma,3,9,9,9.0,39,271.0
+1304116,2022,Mumbai,2022-05-22,League,bat,wickets,5.0,158.0,20.0,N,,AK Chaudhary,NA Patwardhan,15,11,15,11.0,39,237.0
+1312197,2022,Kolkata,2022-05-24,Qualifier 1,field,wickets,7.0,189.0,20.0,N,,BNJ Oxenford,VK Sharma,12,5,5,5.0,11,160.0
+1312198,2022,Kolkata,2022-05-25,Eliminator,field,runs,14.0,208.0,20.0,N,,J Madanagopal,MA Gough,14,8,8,14.0,11,532.0
+1312199,2022,Ahmedabad,2022-05-27,Qualifier 2,field,wickets,7.0,158.0,20.0,N,,CB Gaffaney,Nitin Menon,14,12,12,12.0,22,262.0
+1312200,2022,Ahmedabad,2022-05-29,Final,bat,wickets,7.0,131.0,20.0,N,,CB Gaffaney,Nitin Menon,12,5,12,5.0,22,231.0
+1359475,2023,Ahmedabad,2023-03-31,League,field,wickets,5.0,179.0,20.0,N,,Nitin Menon,HAS Khalid,1,5,5,5.0,22,554.0
+1359476,2023,Chandigarh,2023-04-01,League,field,runs,7.0,154.0,16.0,N,D/L,BNJ Oxenford,YC Barde,11,7,7,11.0,27,91.0
+1359477,2023,Lucknow,2023-04-01,League,field,runs,50.0,194.0,20.0,N,,AK Chaudhary,NA Patwardhan,8,3,3,8.0,4,376.0
+1359478,2023,Hyderabad,2023-04-02,League,field,runs,72.0,204.0,20.0,N,,KN Ananthapadmanabhan,R Pandit,12,15,15,12.0,28,262.0
+1359479,2023,Bengaluru,2023-04-02,League,field,wickets,8.0,172.0,20.0,N,,Nitin Menon,Tapan Sharma,9,14,14,14.0,18,202.0
+1359480,2023,Chennai,2023-04-03,League,field,runs,12.0,218.0,20.0,N,,A Totre,BNJ Oxenford,1,8,8,1.0,19,399.0
+1359481,2023,Delhi,2023-04-04,League,field,wickets,6.0,163.0,20.0,N,,A Nand Kishore,GR Sadashiv Iyer,3,5,5,5.0,1,105.0
+1359482,2023,Guwahati,2023-04-05,League,field,runs,5.0,198.0,20.0,N,,KN Ananthapadmanabhan,MV Saidharshan Kumar,11,12,12,11.0,3,448.0
+1359483,2023,Kolkata,2023-04-06,League,field,runs,81.0,205.0,20.0,N,,Vinod Seshan,VK Sharma,7,14,14,7.0,11,612.0
+1359484,2023,Lucknow,2023-04-07,League,bat,wickets,5.0,122.0,20.0,N,,J Madanagopal,YC Barde,15,8,15,8.0,4,308.0
+1359485,2023,Guwahati,2023-04-08,League,field,runs,57.0,200.0,20.0,N,,Navdeep Singh,MV Saidharshan Kumar,12,3,3,12.0,3,730.0
+1359486,2023,Mumbai,2023-04-08,League,field,wickets,7.0,158.0,20.0,N,,CB Gaffaney,NA Patwardhan,9,1,1,1.0,39,516.0
+1359487,2023,Ahmedabad,2023-04-09,League,bat,wickets,3.0,205.0,20.0,N,,Nitin Menon,Tapan Sharma,5,7,5,7.0,22,531.0
+1359488,2023,Hyderabad,2023-04-09,League,field,wickets,8.0,144.0,20.0,N,,BNJ Oxenford,UV Gandhe,11,15,15,15.0,28,562.0
+1359489,2023,Bengaluru,2023-04-10,League,field,wickets,1.0,213.0,20.0,N,,AK Chaudhary,A Nand Kishore,14,8,8,8.0,18,433.0
+1359490,2023,Delhi,2023-04-11,League,field,wickets,6.0,173.0,20.0,N,,MA Gough,R Pandit,3,9,9,9.0,1,524.0
+1359491,2023,Chennai,2023-04-12,League,field,runs,3.0,176.0,20.0,N,,Vinod Seshan,VK Sharma,12,1,1,12.0,19,495.0
+1359492,2023,Chandigarh,2023-04-13,League,field,wickets,6.0,154.0,20.0,N,,A Totre,J Madanagopal,11,5,5,5.0,27,401.0
+1359493,2023,Kolkata,2023-04-14,League,field,runs,23.0,229.0,20.0,N,,CB Gaffaney,GR Sadashiv Iyer,15,7,7,15.0,11,227.0
+1359494,2023,Bengaluru,2023-04-15,League,field,runs,23.0,175.0,20.0,N,,KN Ananthapadmanabhan,MV Saidharshan Kumar,14,3,3,14.0,18,699.0
+1359495,2023,Lucknow,2023-04-15,League,field,wickets,2.0,160.0,20.0,N,,HAS Khalid,VK Sharma,8,11,11,11.0,4,653.0
+1359496,2023,Mumbai,2023-04-16,League,field,wickets,5.0,186.0,20.0,N,,BNJ Oxenford,UV Gandhe,7,9,9,9.0,39,707.0
+1359497,2023,Ahmedabad,2023-04-16,League,field,wickets,3.0,178.0,20.0,N,,AK Chaudhary,CB Gaffaney,5,12,12,12.0,22,613.0
+1359498,2023,Bengaluru,2023-04-17,League,field,runs,8.0,227.0,20.0,N,,KN Ananthapadmanabhan,Navdeep Singh,1,14,14,1.0,18,184.0
+1359499,2023,Hyderabad,2023-04-18,League,field,runs,14.0,193.0,20.0,N,,Nitin Menon,Vinod Seshan,9,15,15,9.0,28,126.0
+1359500,2023,Jaipur,2023-04-19,League,field,runs,10.0,155.0,20.0,N,,J Madanagopal,YC Barde,8,12,12,8.0,31,404.0
+1359501,2023,Chandigarh,2023-04-20,League,field,runs,24.0,175.0,20.0,N,,AK Chaudhary,GR Sadashiv Iyer,14,11,11,14.0,27,423.0
+1359502,2023,Delhi,2023-04-20,League,field,wickets,4.0,128.0,20.0,N,,MA Gough,R Pandit,7,3,3,3.0,1,241.0
+1359503,2023,Chennai,2023-04-21,League,field,wickets,7.0,135.0,20.0,N,,HAS Khalid,VK Sharma,15,1,1,1.0,19,516.0
+1359504,2023,Lucknow,2023-04-22,League,bat,runs,7.0,136.0,20.0,N,,A Totre,RJ Tucker,5,8,5,5.0,4,401.0
+1359505,2023,Mumbai,2023-04-22,League,field,runs,13.0,215.0,20.0,N,,CB Gaffaney,GR Sadashiv Iyer,11,9,9,11.0,39,606.0
+1359506,2023,Bengaluru,2023-04-23,League,field,runs,7.0,190.0,20.0,N,,MA Gough,MV Saidharshan Kumar,14,12,12,14.0,18,217.0
+1359507,2023,Kolkata,2023-04-23,League,field,runs,49.0,236.0,20.0,N,,Nitin Menon,Tapan Sharma,1,7,7,1.0,11,53.0
+1359508,2023,Hyderabad,2023-04-24,League,bat,runs,7.0,145.0,20.0,N,,J Madanagopal,RJ Tucker,3,15,3,3.0,28,61.0
+1359509,2023,Ahmedabad,2023-04-25,League,field,runs,55.0,208.0,20.0,N,,AK Chaudhary,A Nand Kishore,5,9,9,5.0,22,10.0
+1359510,2023,Bengaluru,2023-04-26,League,field,runs,21.0,201.0,20.0,N,,KN Ananthapadmanabhan,R Pandit,7,14,14,7.0,18,150.0
+1359511,2023,Jaipur,2023-04-27,League,bat,runs,32.0,203.0,20.0,N,,A Totre,YC Barde,12,1,12,12.0,31,730.0
+1359512,2023,Chandigarh,2023-04-28,League,field,runs,56.0,258.0,20.0,N,,Nitin Menon,Vinod Seshan,8,11,11,8.0,27,404.0
+1359513,2023,Kolkata,2023-04-29,League,field,wickets,7.0,180.0,20.0,N,,NA Patwardhan,GR Sadashiv Iyer,7,5,5,5.0,11,254.0
+1359514,2023,Delhi,2023-04-29,League,bat,runs,9.0,198.0,20.0,N,,MA Gough,Navdeep Singh,15,3,15,15.0,1,406.0
+1359515,2023,Chennai,2023-04-30,League,bat,wickets,4.0,201.0,20.0,N,,RJ Tucker,UV Gandhe,1,11,1,11.0,19,184.0
+1359516,2023,Mumbai,2023-04-30,League,bat,wickets,6.0,213.0,20.0,N,,Vinod Seshan,VK Sharma,12,9,12,9.0,39,730.0
+1359517,2023,Lucknow,2023-05-01,League,bat,runs,18.0,127.0,20.0,N,,AK Chaudhary,GR Sadashiv Iyer,14,8,14,14.0,4,202.0
+1359518,2023,Ahmedabad,2023-05-02,League,bat,runs,5.0,131.0,20.0,N,,MA Gough,R Pandit,3,5,3,3.0,22,422.0
+1359519,2023,Lucknow,2023-05-03,League,field,no result,,,,N,,AK Chaudhary,NA Patwardhan,8,1,1,,4,
+1359520,2023,Chandigarh,2023-05-03,League,field,wickets,6.0,215.0,20.0,N,,J Madanagopal,RJ Tucker,11,9,9,9.0,27,250.0
+1359521,2023,Hyderabad,2023-05-04,League,bat,runs,5.0,172.0,20.0,N,,KN Ananthapadmanabhan,MA Gough,7,15,7,7.0,28,150.0
+1359522,2023,Jaipur,2023-05-05,League,bat,wickets,9.0,119.0,20.0,N,,HAS Khalid,VK Sharma,12,5,12,5.0,31,554.0
+1359523,2023,Chennai,2023-05-06,League,field,wickets,6.0,140.0,20.0,N,,BNJ Oxenford,Navdeep Singh,9,1,1,1.0,19,364.0
+1359524,2023,Delhi,2023-05-06,League,bat,wickets,7.0,182.0,20.0,N,,RJ Tucker,YC Barde,14,3,14,3.0,1,477.0
+1359525,2023,Ahmedabad,2023-05-07,League,field,runs,56.0,228.0,20.0,N,,AK Chaudhary,A Nand Kishore,5,8,8,5.0,22,652.0
+1359526,2023,Jaipur,2023-05-07,League,bat,wickets,4.0,215.0,20.0,N,,Nitin Menon,Vinod Seshan,12,15,12,15.0,31,213.0
+1359527,2023,Kolkata,2023-05-08,League,bat,wickets,5.0,180.0,20.0,N,,A Totre,J Madanagopal,11,7,11,7.0,11,42.0
+1359528,2023,Mumbai,2023-05-09,League,field,wickets,6.0,200.0,20.0,N,,HAS Khalid,VK Sharma,14,9,9,9.0,39,583.0
+1359529,2023,Chennai,2023-05-10,League,bat,runs,27.0,168.0,20.0,N,,CB Gaffaney,NA Patwardhan,1,3,1,1.0,19,516.0
+1359530,2023,Kolkata,2023-05-11,League,field,wickets,9.0,150.0,20.0,N,,RJ Tucker,MV Saidharshan Kumar,7,12,12,12.0,11,730.0
+1359531,2023,Mumbai,2023-05-12,League,field,runs,27.0,219.0,20.0,N,,Nitin Menon,Tapan Sharma,9,5,5,9.0,39,583.0
+1359532,2023,Hyderabad,2023-05-13,League,bat,wickets,7.0,183.0,20.0,N,,A Totre,J Madanagopal,15,8,15,8.0,28,483.0
+1359533,2023,Delhi,2023-05-13,League,field,runs,31.0,168.0,20.0,N,,CB Gaffaney,NA Patwardhan,11,3,3,11.0,1,470.0
+1359534,2023,Jaipur,2023-05-14,League,bat,runs,112.0,172.0,20.0,N,,KN Ananthapadmanabhan,Navdeep Singh,14,12,14,14.0,31,719.0
+1359535,2023,Chennai,2023-05-14,League,bat,wickets,6.0,145.0,20.0,N,,Tapan Sharma,Vinod Seshan,1,7,1,7.0,19,531.0
+1359536,2023,Ahmedabad,2023-05-15,League,field,runs,34.0,189.0,20.0,N,,J Madanagopal,UV Gandhe,5,15,15,5.0,22,652.0
+1359537,2023,Lucknow,2023-05-16,League,field,runs,5.0,178.0,20.0,N,,AK Chaudhary,A Nand Kishore,8,9,9,8.0,4,404.0
+1359538,2023,Dharamsala,2023-05-17,League,field,runs,15.0,214.0,20.0,N,,KN Ananthapadmanabhan,MV Saidharshan Kumar,3,11,11,3.0,14,541.0
+1359539,2023,Hyderabad,2023-05-18,League,field,wickets,8.0,187.0,20.0,N,,BNJ Oxenford,VK Sharma,15,14,14,14.0,28,699.0
+1359540,2023,Dharamsala,2023-05-19,League,field,wickets,4.0,188.0,20.0,N,,A Nand Kishore,RJ Tucker,11,12,12,12.0,14,155.0
+1359541,2023,Delhi,2023-05-20,League,bat,runs,77.0,224.0,20.0,N,,CB Gaffaney,NA Patwardhan,1,3,1,1.0,1,520.0
+1359542,2023,Kolkata,2023-05-20,League,field,runs,1.0,177.0,20.0,N,,J Madanagopal,UV Gandhe,8,7,7,8.0,11,433.0
+1359543,2023,Mumbai,2023-05-21,League,field,wickets,8.0,201.0,20.0,N,,KN Ananthapadmanabhan,RJ Tucker,15,9,9,9.0,39,126.0
+1359544,2023,Bengaluru,2023-05-21,League,field,wickets,6.0,198.0,20.0,N,,Nitin Menon,VK Sharma,14,5,5,5.0,18,652.0
+1370350,2023,Chennai,2023-05-23,Qualifier 1,field,runs,15.0,173.0,20.0,N,,AK Chaudhary,CB Gaffaney,1,5,5,1.0,19,520.0
+1370351,2023,Chennai,2023-05-24,Eliminator,bat,runs,81.0,183.0,20.0,N,,BNJ Oxenford,VK Sharma,9,8,9,9.0,19,78.0
+1370352,2023,Ahmedabad,2023-05-26,Qualifier 2,field,runs,62.0,234.0,20.0,N,,Nitin Menon,RJ Tucker,5,9,9,5.0,22,652.0
+1370353,2023,Ahmedabad,2023-05-29,Final,field,wickets,5.0,171.0,15.0,N,D/L,Nitin Menon,RJ Tucker,5,1,1,1.0,22,184.0
+1422119,2024,Chennai,2024-03-22,League,bat,wickets,6.0,174.0,20.0,N,,HAS Khalid,VK Sharma,14,1,14,1.0,19,430.0
+1422120,2024,Mohali,2024-03-23,League,field,wickets,4.0,175.0,20.0,N,,J Madanagopal,NA Patwardhan,3,11,11,11.0,20,606.0
+1422121,2024,Kolkata,2024-03-23,League,field,runs,4.0,209.0,20.0,N,,R Pandit,YC Barde,7,15,15,7.0,11,42.0
+1422122,2024,Jaipur,2024-03-24,League,bat,runs,20.0,194.0,20.0,N,,A Totre,HDPK Dharmasena,12,8,12,12.0,31,632.0
+1422123,2024,Ahmedabad,2024-03-24,League,field,runs,6.0,169.0,20.0,N,,VA Kulkarni,VK Sharma,5,9,9,5.0,22,105.0
+1422124,2024,Bengaluru,2024-03-25,League,field,wickets,4.0,177.0,20.0,N,,AK Chaudhary,MV Saidharshan Kumar,11,14,14,14.0,18,699.0
+1422125,2024,Chennai,2024-03-26,League,field,runs,63.0,207.0,20.0,N,,AG Wharf,Tapan Sharma,1,5,5,1.0,19,563.0
+1422126,2024,Hyderabad,2024-03-27,League,field,runs,31.0,278.0,20.0,N,,KN Ananthapadmanabhan,UV Gandhe,15,9,9,15.0,28,75.0
+1422127,2024,Jaipur,2024-03-28,League,field,runs,12.0,186.0,20.0,N,,A Nand Kishore,Nitin Menon,12,3,3,12.0,31,503.0
+1422128,2024,Bengaluru,2024-03-29,League,field,wickets,7.0,183.0,20.0,N,,AK Chaudhary,R Pandit,14,7,7,7.0,18,617.0
+1422129,2024,Lucknow,2024-03-30,League,bat,runs,21.0,200.0,20.0,N,,J Madanagopal,Navdeep Singh,8,11,8,8.0,4,405.0
+1422130,2024,Ahmedabad,2024-03-31,League,bat,wickets,7.0,163.0,20.0,N,,HAS Khalid,VK Sharma,15,5,15,5.0,22,401.0
+1422131,2024,Visakhapatnam,2024-03-31,League,bat,runs,20.0,192.0,20.0,N,,HDPK Dharmasena,Vinod Seshan,3,1,3,3.0,9,310.0
+1422132,2024,Mumbai,2024-04-01,League,field,wickets,6.0,126.0,20.0,N,,MV Saidharshan Kumar,YC Barde,9,12,12,12.0,39,673.0
+1422133,2024,Bengaluru,2024-04-02,League,field,runs,28.0,182.0,20.0,N,,J Madanagopal,NA Patwardhan,8,14,14,8.0,18,405.0
+1422134,2024,Visakhapatnam,2024-04-03,League,bat,runs,106.0,273.0,20.0,N,,A Totre,UV Gandhe,7,3,7,7.0,9,617.0
+1422135,2024,Ahmedabad,2024-04-04,League,field,wickets,3.0,200.0,20.0,N,,Nitin Menon,VA Kulkarni,5,11,11,11.0,22,645.0
+1422136,2024,Hyderabad,2024-04-05,League,field,wickets,6.0,166.0,20.0,N,,R Pandit,YC Barde,1,15,15,15.0,28,75.0
+1422137,2024,Jaipur,2024-04-06,League,field,wickets,6.0,184.0,20.0,N,,AG Wharf,Tapan Sharma,14,12,12,12.0,31,262.0
+1422138,2024,Mumbai,2024-04-07,League,field,runs,29.0,235.0,20.0,N,,HDPK Dharmasena,UV Gandhe,9,3,3,9.0,39,511.0
+1422139,2024,Lucknow,2024-04-07,League,bat,runs,33.0,164.0,20.0,N,,A Nand Kishore,VK Sharma,8,5,8,8.0,4,736.0
+1426260,2024,Chennai,2024-04-08,League,field,wickets,7.0,138.0,20.0,N,,AK Chaudhary,MV Saidharshan Kumar,7,1,1,1.0,19,516.0
+1426261,2024,Mohali,2024-04-09,League,field,runs,2.0,183.0,20.0,N,,Navdeep Singh,NA Patwardhan,15,11,11,15.0,20,453.0
+1426262,2024,Jaipur,2024-04-10,League,field,wickets,3.0,197.0,20.0,N,,HDPK Dharmasena,Vinod Seshan,12,5,5,5.0,31,554.0
+1426263,2024,Mumbai,2024-04-11,League,field,wickets,7.0,197.0,20.0,N,,Nitin Menon,VA Kulkarni,14,9,9,9.0,39,271.0
+1426264,2024,Lucknow,2024-04-12,League,bat,wickets,6.0,168.0,20.0,N,,R Pandit,YC Barde,8,3,8,3.0,4,333.0
+1426265,2024,Mohali,2024-04-13,League,field,wickets,3.0,148.0,20.0,N,,AK Chaudhary,Tapan Sharma,11,12,12,12.0,20,613.0
+1426266,2024,Kolkata,2024-04-14,League,field,wickets,8.0,162.0,20.0,N,,A Totre,Vinod Seshan,8,7,7,7.0,11,477.0
+1426267,2024,Mumbai,2024-04-14,League,field,runs,20.0,207.0,20.0,N,,Nitin Menon,HAS Khalid,1,9,9,1.0,39,364.0
+1426268,2024,Bengaluru,2024-04-15,League,field,runs,25.0,288.0,20.0,N,,AK Chaudhary,R Pandit,15,14,14,15.0,18,681.0
+1426269,2024,Kolkata,2024-04-16,League,field,wickets,2.0,224.0,20.0,N,,MA Gough,UV Gandhe,7,12,12,12.0,11,262.0
+1426270,2024,Ahmedabad,2024-04-17,League,field,wickets,6.0,90.0,20.0,N,,NA Patwardhan,VK Sharma,5,3,3,3.0,22,538.0
+1426271,2024,Mohali,2024-04-18,League,field,runs,9.0,193.0,20.0,N,,A Nand Kishore,VA Kulkarni,9,11,11,9.0,20,271.0
+1426272,2024,Lucknow,2024-04-19,League,field,wickets,8.0,177.0,20.0,N,,AK Chaudhary,R Pandit,1,8,8,8.0,4,314.0
+1426273,2024,Delhi,2024-04-20,League,field,runs,67.0,267.0,20.0,N,,J Madanagopal,Navdeep Singh,15,3,3,15.0,1,681.0
+1426274,2024,Kolkata,2024-04-21,League,field,runs,1.0,223.0,20.0,N,,A Totre,Vinod Seshan,7,14,14,7.0,11,42.0
+1426275,2024,Mohali,2024-04-21,League,bat,wickets,3.0,143.0,20.0,N,,A Nand Kishore,VA Kulkarni,11,5,11,5.0,20,507.0
+1426276,2024,Jaipur,2024-04-22,League,bat,wickets,9.0,180.0,20.0,N,,AK Chaudhary,MV Saidharshan Kumar,9,12,9,12.0,31,639.0
+1426277,2024,Chennai,2024-04-23,League,field,wickets,6.0,211.0,20.0,N,,NA Patwardhan,Tapan Sharma,1,8,8,8.0,19,404.0
+1426278,2024,Delhi,2024-04-24,League,field,runs,4.0,225.0,20.0,N,,KN Ananthapadmanabhan,UV Gandhe,3,5,5,3.0,1,538.0
+1426279,2024,Hyderabad,2024-04-25,League,bat,runs,35.0,207.0,20.0,N,,Nitin Menon,HAS Khalid,14,15,14,14.0,28,532.0
+1426280,2024,Kolkata,2024-04-26,League,field,wickets,8.0,262.0,20.0,N,,AK Chaudhary,YC Barde,7,11,11,11.0,11,276.0
+1426281,2024,Delhi,2024-04-27,League,field,runs,10.0,258.0,20.0,N,,Navdeep Singh,NA Patwardhan,3,9,9,3.0,1,253.0
+1426282,2024,Lucknow,2024-04-27,League,field,wickets,7.0,197.0,20.0,N,,KN Ananthapadmanabhan,MA Gough,8,12,12,12.0,4,632.0
+1426283,2024,Ahmedabad,2024-04-28,League,field,wickets,9.0,201.0,20.0,N,,Nitin Menon,VK Sharma,5,14,14,14.0,22,720.0
+1426284,2024,Chennai,2024-04-28,League,field,runs,78.0,213.0,20.0,N,,R Pandit,MV Saidharshan Kumar,1,15,15,1.0,19,520.0
+1426285,2024,Kolkata,2024-04-29,League,bat,wickets,7.0,154.0,20.0,N,,Navdeep Singh,Tapan Sharma,3,7,3,7.0,11,150.0
+1426286,2024,Lucknow,2024-04-30,League,field,wickets,4.0,145.0,20.0,N,,MA Gough,UV Gandhe,9,8,8,8.0,4,404.0
+1426287,2024,Chennai,2024-05-01,League,field,wickets,7.0,163.0,20.0,N,,HAS Khalid,VK Sharma,1,11,11,11.0,19,237.0
+1426288,2024,Hyderabad,2024-05-02,League,bat,runs,1.0,202.0,20.0,N,,AK Chaudhary,YC Barde,15,12,15,15.0,28,102.0
+1426289,2024,Mumbai,2024-05-03,League,field,runs,24.0,170.0,20.0,N,,J Madanagopal,Tapan Sharma,7,9,9,7.0,39,707.0
+1426290,2024,Bengaluru,2024-05-04,League,field,wickets,4.0,148.0,20.0,N,,A Totre,Vinod Seshan,5,14,14,14.0,18,423.0
+1426291,2024,Dharamsala,2024-05-05,League,field,runs,28.0,168.0,20.0,N,,A Nand Kishore,VA Kulkarni,1,11,11,1.0,14,516.0
+1426292,2024,Lucknow,2024-05-05,League,field,runs,98.0,236.0,20.0,N,,MV Saidharshan Kumar,YC Barde,7,8,8,7.0,4,617.0
+1426293,2024,Mumbai,2024-05-06,League,field,wickets,7.0,174.0,20.0,N,,Navdeep Singh,Tapan Sharma,15,9,9,9.0,39,583.0
+1426294,2024,Delhi,2024-05-07,League,field,runs,20.0,222.0,20.0,N,,KN Ananthapadmanabhan,UV Gandhe,3,12,12,3.0,1,333.0
+1426295,2024,Hyderabad,2024-05-08,League,bat,wickets,10.0,166.0,20.0,N,,MV Saidharshan Kumar,YC Barde,8,15,8,15.0,28,681.0
+1426296,2024,Dharamsala,2024-05-09,League,field,runs,60.0,242.0,20.0,N,,Nitin Menon,HAS Khalid,14,11,11,14.0,14,699.0
+1426297,2024,Ahmedabad,2024-05-10,League,field,runs,35.0,232.0,20.0,N,,KN Ananthapadmanabhan,NA Patwardhan,5,1,1,5.0,22,652.0
+1426298,2024,Kolkata,2024-05-11,League,field,runs,18.0,158.0,16.0,N,,UV Gandhe,Vinod Seshan,7,9,9,7.0,11,150.0
+1426299,2024,Chennai,2024-05-12,League,bat,wickets,5.0,142.0,20.0,N,,R Pandit,YC Barde,12,1,12,1.0,19,654.0
+1426300,2024,Bengaluru,2024-05-12,League,field,runs,47.0,188.0,20.0,N,,A Nand Kishore,VA Kulkarni,14,3,3,14.0,18,126.0
+1426302,2024,Delhi,2024-05-14,League,field,runs,19.0,209.0,20.0,N,,A Totre,Vinod Seshan,3,8,8,3.0,1,241.0
+1426303,2024,Guwahati,2024-05-15,League,bat,wickets,5.0,145.0,20.0,N,,R Pandit,MV Saidharshan Kumar,12,11,12,11.0,3,606.0
+1426305,2024,Mumbai,2024-05-17,League,field,runs,18.0,215.0,20.0,N,,Navdeep Singh,R Pandit,8,9,9,8.0,39,433.0
+1426306,2024,Bengaluru,2024-05-18,League,field,runs,27.0,219.0,20.0,N,,A Totre,KN Ananthapadmanabhan,14,1,1,14.0,18,202.0
+1426307,2024,Hyderabad,2024-05-19,League,bat,wickets,4.0,215.0,20.0,N,,Nitin Menon,VK Sharma,11,15,11,15.0,28,75.0
+1426309,2024,Ahmedabad,2024-05-21,Qualifier 1,bat,wickets,8.0,160.0,20.0,N,,AK Chaudhary,R Pandit,15,7,15,7.0,22,375.0
+1426310,2024,Ahmedabad,2024-05-22,Eliminator,field,wickets,4.0,173.0,20.0,N,,KN Ananthapadmanabhan,MV Saidharshan Kumar,14,12,12,12.0,22,495.0
+1426311,2024,Chennai,2024-05-24,Qualifier 2,field,runs,36.0,176.0,20.0,N,,Nitin Menon,VK Sharma,15,12,12,15.0,19,642.0
+1426312,2024,Chennai,2024-05-26,Final,bat,wickets,8.0,114.0,20.0,N,,J Madanagopal,Nitin Menon,15,7,15,7.0,19,375.0
